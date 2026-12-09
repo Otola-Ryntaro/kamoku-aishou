@@ -1,0 +1,273 @@
+{
+  "features": [
+    {
+      "id": "diagnostic_workup",
+      "label": "診断・原因精査",
+      "kind": "診療機能",
+      "description": "受診先を決めにくい症状や診断の定まらない患者を受け、病歴・診察・既存の検査結果をまとめて評価する。",
+      "question": "どのような未診断例を受け付け、紹介元へいつ所見を返しますか。"
+    },
+    {
+      "id": "treatment_referral",
+      "label": "専門治療への橋渡し",
+      "kind": "診療機能",
+      "description": "診断後に必要な治療を他院へつなぎ、受診や結果の確認を行う。",
+      "question": "紹介先を患者とどう選び、予約・受診確認・結果の共有は誰が担いますか。"
+    },
+    {
+      "id": "longitudinal_care",
+      "label": "初期治療・継続診療",
+      "kind": "診療機能",
+      "description": "初期治療から再診、複数疾患の薬物療法や生活支援までを継続して担当する。",
+      "question": "院内で継続する治療と、専門医に併診を依頼する場面は何ですか。"
+    },
+    {
+      "id": "urinary_care",
+      "label": "排尿・尿路の専門診療",
+      "kind": "専門領域",
+      "description": "排尿障害、血尿、尿路疾患などの専門的な評価を扱う。",
+      "question": "初診で対応する症状、実施できる検査、病院に治療を依頼する範囲はどこまでですか。"
+    },
+    {
+      "id": "allergy",
+      "label": "アレルギー診療",
+      "kind": "専門領域",
+      "description": "鼻・眼・皮膚・呼吸器・食物など、アレルギーに関する診療を扱う。",
+      "question": "対象となる年齢・疾患と、当施設で行う検査・治療は何ですか。"
+    },
+    {
+      "id": "airway_esophagus",
+      "label": "気管食道領域",
+      "kind": "専門領域",
+      "description": "喉頭・気管・食道に関わる音声、嚥下、気道の問題などを扱う。",
+      "question": "どの症状や年齢が対象で、どの検査・処置を院内で行い、何を他施設へ依頼しますか。"
+    },
+    {
+      "id": "sleep",
+      "label": "睡眠障害外来",
+      "kind": "専門外来",
+      "description": "睡眠に関する相談・評価を扱う。対象には不眠や日中の眠気、睡眠時無呼吸などがあり、受入範囲は施設によって異なる。",
+      "question": "対象とする睡眠障害、自院で行う検査と継続治療、他施設に依頼する内容は何ですか。"
+    },
+    {
+      "id": "cpap",
+      "label": "CPAP導入・継続管理",
+      "kind": "診療機能",
+      "description": "睡眠時無呼吸に対する陽圧呼吸療法の導入や継続管理を扱う。",
+      "question": "新規導入・他院からの引継ぎ・継続管理のどこまで受け付けますか。"
+    },
+    {
+      "id": "smoking_cessation",
+      "label": "禁煙外来",
+      "kind": "専門外来",
+      "description": "禁煙を希望する人への評価、治療や継続的な支援を扱う。",
+      "question": "現在の新患受入れ、対象者、診療日、支援内容、費用の扱いを確認できますか。"
+    },
+    {
+      "id": "hearing_aids",
+      "label": "聴覚・補聴器外来",
+      "kind": "専門外来",
+      "description": "難聴の評価や補聴器に関する相談、装用後の評価を扱う。",
+      "question": "対象年齢、聴力検査の種類、適合評価・再調整の担当と予約枠はどうなっていますか。"
+    },
+    {
+      "id": "pediatric_acute",
+      "label": "小児の急性症状を受ける",
+      "kind": "診療機能",
+      "description": "発熱、鼻汁、咳、耳痛などの小児の急性症状を受け付ける。",
+      "question": "受入年齢、当日枠、感染症患者の動線と、専門的な評価が必要なときの紹介先はどこですか。"
+    },
+    {
+      "id": "well_child",
+      "label": "乳幼児健診・予防接種",
+      "kind": "診療機能",
+      "description": "乳幼児健診や小児の予防接種を行う。",
+      "question": "対象年齢、自治体事業の取扱い、急性疾患外来と分ける時間帯はどうなっていますか。"
+    },
+    {
+      "id": "ckd",
+      "label": "保存期腎臓病の管理",
+      "kind": "専門領域",
+      "description": "透析導入前の慢性腎臓病などを評価し、他の診療科と経過を共有する。",
+      "question": "紹介を引き受ける対象、検査結果の共有、逆紹介の方法はどうなっていますか。"
+    },
+    {
+      "id": "dialysis",
+      "label": "維持透析",
+      "kind": "診療機能",
+      "description": "維持透析を受ける患者の治療を担う。",
+      "question": "対応する透析の種類、曜日、時間帯、新規や転入の受入れはどうなっていますか。"
+    },
+    {
+      "id": "gi_endoscopy",
+      "label": "消化管内視鏡",
+      "kind": "診療機能",
+      "description": "上部・下部消化管の内視鏡検査や一部の処置を扱う。",
+      "question": "上部・下部のどちらに対応し、依頼検査の予約と所見の返却はどう行いますか。"
+    },
+    {
+      "id": "prenatal_care",
+      "label": "妊婦健診",
+      "kind": "診療機能",
+      "description": "妊娠中の健診や分娩施設との情報共有を扱う。",
+      "question": "妊娠何週まで受け入れ、分娩を担う施設にどのように引き継ぎますか。"
+    },
+    {
+      "id": "childbirth",
+      "label": "分娩の受入れ",
+      "kind": "診療機能",
+      "description": "施設内で分娩を扱う。",
+      "question": "受入れの対象と予約状況、合併症や母児の急変時の連携先はどうなっていますか。"
+    },
+    {
+      "id": "gynecology",
+      "label": "婦人科外来診療",
+      "kind": "専門領域",
+      "description": "月経の相談、更年期の診療、子宮・卵巣の疾患などを扱う。",
+      "question": "診療の対象、対応する検診・処置、専門治療の紹介先はどこですか。"
+    }
+  ],
+  "presets": [
+    {
+      "id": "diagnostic_clinic",
+      "label": "診断・紹介を中心とする総合内科",
+      "departments": [
+        "general"
+      ],
+      "features": [
+        "diagnostic_workup",
+        "treatment_referral"
+      ]
+    },
+    {
+      "id": "primary_care",
+      "label": "初診から継続治療まで担う地域の内科",
+      "departments": [
+        "general"
+      ],
+      "features": [
+        "diagnostic_workup",
+        "longitudinal_care"
+      ]
+    },
+    {
+      "id": "community_urology",
+      "label": "排尿相談・血尿の精査を担う泌尿器科",
+      "departments": [
+        "uro"
+      ],
+      "features": [
+        "urinary_care",
+        "treatment_referral"
+      ]
+    },
+    {
+      "id": "sleep_respiratory",
+      "label": "睡眠時無呼吸・禁煙相談を扱う呼吸器内科",
+      "departments": [
+        "resp"
+      ],
+      "features": [
+        "sleep",
+        "cpap",
+        "smoking_cessation"
+      ]
+    },
+    {
+      "id": "pediatric_ent",
+      "label": "小児の急性症状とアレルギーを扱う耳鼻咽喉科",
+      "departments": [
+        "ent"
+      ],
+      "features": [
+        "pediatric_acute",
+        "allergy"
+      ]
+    },
+    {
+      "id": "hearing_clinic",
+      "label": "聴覚評価・補聴器を中心とする耳鼻咽喉科",
+      "departments": [
+        "ent"
+      ],
+      "features": [
+        "hearing_aids"
+      ]
+    },
+    {
+      "id": "swallow_clinic",
+      "label": "気管食道領域の相談を受ける耳鼻咽喉科",
+      "departments": [
+        "ent"
+      ],
+      "features": [
+        "airway_esophagus",
+        "treatment_referral"
+      ]
+    },
+    {
+      "id": "child_clinic",
+      "label": "急性疾患・乳幼児健診を扱う小児科",
+      "departments": [
+        "ped"
+      ],
+      "features": [
+        "pediatric_acute",
+        "well_child"
+      ]
+    },
+    {
+      "id": "digestive_endoscopy",
+      "label": "消化管内視鏡の依頼を受ける消化器内科",
+      "departments": [
+        "gi"
+      ],
+      "features": [
+        "gi_endoscopy",
+        "treatment_referral"
+      ]
+    },
+    {
+      "id": "dialysis_clinic",
+      "label": "維持透析を扱う腎臓内科",
+      "departments": [
+        "nephro"
+      ],
+      "features": [
+        "dialysis"
+      ]
+    },
+    {
+      "id": "ckd_clinic",
+      "label": "保存期腎臓病を中心とする腎臓内科",
+      "departments": [
+        "nephro"
+      ],
+      "features": [
+        "ckd",
+        "longitudinal_care"
+      ]
+    },
+    {
+      "id": "womens_clinic",
+      "label": "婦人科外来を中心とする診療所",
+      "departments": [
+        "obgyn"
+      ],
+      "features": [
+        "gynecology"
+      ]
+    },
+    {
+      "id": "obstetric_clinic",
+      "label": "妊婦健診・分娩を扱う産科施設",
+      "departments": [
+        "obgyn"
+      ],
+      "features": [
+        "prenatal_care",
+        "childbirth"
+      ]
+    }
+  ]
+}

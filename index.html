@@ -56,6 +56,21 @@
       .sheet { padding: .7rem; }
       #map-detail { grid-row: 1; }
     }
+    .unscored { background: repeating-linear-gradient(-45deg,#f1f3f4 0 5px,#e5eaec 5px 7px); color: #455461; }
+    .facility-sides { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .65rem; }
+    .facility-sides button { text-align: left; padding: .65rem; overflow-wrap: anywhere; }
+    .facility-sides small { display: block; color: inherit; font-size: .8rem; }
+    .facility-editor { padding: 1rem; border: 1px solid #c6d4dd; border-radius: 8px; display: grid; gap: .7rem; }
+    .facility-editor fieldset { min-width: 0; margin: 0; border: 0; padding: 0; }
+    .facility-editor legend { font-weight: 650; padding: .35rem 0; }
+    .choice-list { display: flex; flex-wrap: wrap; gap: .35rem .55rem; }
+    .choice-list label { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid #c5d4dd; border-radius: 5px; padding: .2rem .5rem; cursor: pointer; }
+    .choice-list label:has(:checked) { background: #e0edf4; border-color: #668aa3; }
+    .choice-list input { margin: 0; }
+    #facility-results > * + * { margin-top: .75rem; }
+    #facility-results td { overflow-wrap: anywhere; } #facility-results table { table-layout: fixed; }
+    #facility-results th:first-child { width: 24%; }
+    .facility-editor select, .selects select { max-width: 100%; } #view-facility-container label { min-width: 0; }
   </style>
 </head>
 <body>
@@ -70,27 +85,46 @@
   <main>
     <section id="loading" class="sheet" aria-live="polite">
       <p id="load-status">診療科データを読み込んでいます。</p>
-      <label id="local-label" hidden>同梱の <code>data/rejection_scores_16x16.json</code> を選択 <input id="local-data" type="file" accept=".json,application/json"></label>
+      <label id="local-label" hidden>同梱のスコアJSONと <code>facility_catalog.json</code> を選択（複数選択可） <input id="local-data" type="file" multiple accept=".json,application/json"></label>
     </section>
     <div id="app" hidden>
       <section class="notice" aria-label="見方"><p id="scope-note"></p>
         <a href="docs/research_report.md">評価方法と資料</a>
       </section>
       <nav class="tools" aria-label="表示切替" style="margin:1rem 0">
+        <button id="btn-view-facility" data-view="facility">施設A・Bの診療内容を比較</button>
         <button id="btn-view-map" data-view="map">関係図</button>
-        <button id="btn-view-heatmap" data-view="heatmap">16×16表</button>
+        <button id="btn-view-heatmap" data-view="heatmap">18×18表</button>
         <button id="btn-view-matrix" data-view="matrix">ペア比較</button>
         <button id="btn-view-sim" data-view="sim">モールの組み合わせ</button>
       </nav>
+      <section id="view-facility-container" hidden>
+        <section class="sheet">
+          <div class="headrow"><h2>施設の診療内容を比較</h2><label>運営形態 <select id="facility-owner"><option value="separate">独立した施設（同じ医療モールなど）</option><option value="shared">同じ医療法人</option></select></label></div>
+          <p>初めて試す場合は比較例を開くか、施設AとBに主科や実施している診療を入力してください。未選択の項目は未確認として扱います。</p>
+          <div class="selects"><label>比較例 <select id="facility-example"></select></label><button type="button" id="apply-example">両施設に例を適用</button></div>
+          <div class="facility-sides" role="group" aria-label="編集する施設"><button id="facility-side-a" type="button" data-side="0"></button><button id="facility-side-b" type="button" data-side="1"></button></div>
+          <div class="facility-editor">
+            <h3 id="facility-editor-title"></h3>
+            <div class="selects"><label>施設名（任意） <input id="facility-name" type="text" maxlength="60" autocomplete="off" placeholder="施設の名称"></label>
+              <label>この施設の設定例 <select id="facility-preset"></select></label><button type="button" id="apply-preset">編集中の施設に適用</button></div>
+            <fieldset><legend>主な診療科（複数選択可）</legend><div id="facility-depts" class="choice-list"></div></fieldset>
+            <div id="facility-features"></div>
+          </div>
+          <div class="headrow"><span class="note" id="facility-save-note">このブラウザに入力内容を保存します。</span><button id="reset-facility" type="button">両施設の設定をリセット</button></div>
+          <span id="facility-message" role="status" class="note"></span>
+        </section>
+        <section class="sheet" aria-labelledby="facility-result-title"><h2 id="facility-result-title">選択した内容の共通点と違い</h2><div id="facility-results"></div></section>
+      </section>
       <section id="view-map-container">
         <div class="sheet">
           <div class="selects"><label>注目する診療科 <select id="map-dept"></select></label>
             <label id="dir-label">見る方向 <select id="map-dir"><option value="out">選択科から見た他科</option><option value="in">他科から見た選択科</option></select></label>
-            <label id="filter-label">表示条件 <select id="map-filter"><option value="all">すべて</option><option value="high">どちらかが65点以上</option><option value="gap">方向差が20点以上</option><option value="low">両方向とも34点以下</option></select></label>
+            <label id="filter-label">表示条件 <select id="map-filter"><option value="all">すべて</option><option value="unassessed">未評価のみ</option><option value="high">どちらかが65点以上</option><option value="gap">方向差が20点以上</option><option value="low">両方向とも34点以下</option></select></label>
           </div>
           <div class="actions" id="spotlights" style="margin-top:.65rem" aria-label="ペアの例"></div>
         </div>
-        <div class="split"><section class="sheet"><h2 id="network-title"></h2><p class="note" id="network-note"></p><svg id="relation-svg" class="ring" viewBox="0 0 820 650" aria-label="16診療科の関係図"></svg></section>
+        <div class="split"><section class="sheet"><h2 id="network-title"></h2><p class="note" id="network-note"></p><svg id="relation-svg" class="ring" viewBox="0 0 820 650" aria-label="18診療科の関係図"></svg></section>
           <aside class="sheet" id="map-detail"></aside></div>
         <section class="sheet" id="dept-list" hidden></section>
       </section>
@@ -115,15 +149,15 @@
       </section>
     </div>
   </main>
-  <footer>16診療科。施設ごとの診療内容・医療資源・地域の患者層により、実際の関係は変わります。</footer>
+  <footer>18診療科。施設ごとの診療内容・医療資源・地域の患者層により、実際の関係は変わります。</footer>
   <script>
     "use strict";
     const DEPARTMENTS = [
       {"id": "ent", "name": "耳鼻咽喉科", "short": "耳鼻咽喉科", "tiny": "耳鼻", "color": "#1e3a5f", "svgIcon": "<path d=\"M9 12a3 3 0 1 1 6 0c0 2-1.5 3-1.5 5a1.5 1.5 0 0 1-3 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M6.5 11.5a5.5 5.5 0 1 1 11 0c0 3.5-2.5 5-2.5 7.5a2 2 0 0 1-4 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/>"},
       {"id": "ped", "name": "小児科", "short": "小児科", "tiny": "小児", "color": "#c83e59", "svgIcon": "<circle cx=\"12\" cy=\"8\" r=\"3.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M6 19.5c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>"},
       {"id": "obgyn", "name": "産婦人科", "short": "産婦人科", "tiny": "産婦", "color": "#be185d", "svgIcon": "<circle cx=\"12\" cy=\"9\" r=\"4.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M12 13.5V20M9 17h6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>"},
-      {"id": "resp", "name": "呼吸器・アレルギー科", "short": "呼吸器科", "tiny": "呼吸", "color": "#0d7a6f", "svgIcon": "<path d=\"M12 4v10M12 9c-3 0-6 2.5-6 7.5 0 1.5 1 2.5 2.5 2.5 1.8 0 2.5-1.5 2.5-4V10M12 9c3 0 6 2.5 6 7.5 0 1.5-1 2.5-2.5 2.5-1.8 0-2.5-1.5-2.5-4V10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"},
-      {"id": "gi", "name": "消化器・一般内科", "short": "消化器/内科", "tiny": "消内", "color": "#2b6e58", "svgIcon": "<path d=\"M6 4v5a6 6 0 0 0 12 0V4M12 15v3a3 3 0 0 0 6 0v-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"14\" r=\"1.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>"},
+      {"id": "resp", "name": "呼吸器内科", "short": "呼吸器内科", "tiny": "呼吸", "color": "#0d7a6f", "svgIcon": "<path d=\"M12 4v10M12 9c-3 0-6 2.5-6 7.5 0 1.5 1 2.5 2.5 2.5 1.8 0 2.5-1.5 2.5-4V10M12 9c3 0 6 2.5 6 7.5 0 1.5-1 2.5-2.5 2.5-1.8 0-2.5-1.5-2.5-4V10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"},
+      {"id": "gi", "name": "消化器内科", "short": "消化器内科", "tiny": "消内", "color": "#2b6e58", "svgIcon": "<path d=\"M6 4v5a6 6 0 0 0 12 0V4M12 15v3a3 3 0 0 0 6 0v-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"14\" r=\"1.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/>"},
       {"id": "cardio", "name": "循環器内科", "short": "循環器内科", "tiny": "循環", "color": "#b91c1c", "svgIcon": "<path d=\"M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/>"},
       {"id": "nephro", "name": "腎臓内科", "short": "腎臓内科", "tiny": "腎臓", "color": "#0369a1", "svgIcon": "<path d=\"M8 6c-2.5 0-4 2.2-4 6s1.5 6 4 6c1.5 0 2.2-1 2.2-2.2 0-1-.7-1.6-.7-3.8s.7-2.8.7-3.8C10.2 7 9.5 6 8 6zM16 6c2.5 0 4 2.2 4 6s-1.5 6-4 6c-1.5 0-2.2-1-2.2-2.2 0-1 .7-1.6.7-3.8s-.7-2.8-.7-3.8C13.8 7 14.5 6 16 6z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/>"},
       {"id": "endo", "name": "内分泌・糖尿病内科", "short": "内分泌/糖尿", "tiny": "内分", "color": "#0f766e", "svgIcon": "<path d=\"M12 3v18M7 8h10M8.5 14h7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"8\" r=\"2.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/>"},
@@ -134,7 +168,9 @@
       {"id": "neuro", "name": "脳神経外科", "short": "脳神経外科", "tiny": "脳外", "color": "#1d4ed8", "svgIcon": "<path d=\"M13 3L5.5 13h5.5L10 21l8.5-10.5H13L13 3z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/>"},
       {"id": "derm", "name": "皮膚科", "short": "皮膚科", "tiny": "皮膚", "color": "#c2410c", "svgIcon": "<circle cx=\"12\" cy=\"12\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/>"},
       {"id": "plas", "name": "形成外科", "short": "形成外科", "tiny": "形成", "color": "#9d174d", "svgIcon": "<path d=\"M12 4l2.2 5.8L20 12l-5.8 2.2L12 20l-2.2-5.8L4 12l5.8-2.2L12 4z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/>"},
-      {"id": "oph", "name": "眼科", "short": "眼科", "tiny": "眼科", "color": "#0e7490", "svgIcon": "<path d=\"M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"12\" r=\"2.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/>"}
+      {"id": "oph", "name": "眼科", "short": "眼科", "tiny": "眼科", "color": "#0e7490", "svgIcon": "<path d=\"M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"12\" r=\"2.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/>"},
+      {"id": "general", "name": "総合内科・総合診療", "short": "総合内科・総診", "tiny": "総診", "color": "#385e74", "svgIcon": "<path d='M12 4v16M4 12h16' fill='none' stroke='currentColor' stroke-width='2.4'/>"},
+      {"id": "uro", "name": "泌尿器科", "short": "泌尿器科", "tiny": "泌尿", "color": "#765d32", "svgIcon": "<path d='M5 4v5c0 4 3 7 7 7s7-3 7-7V4M12 16v5' fill='none' stroke='currentColor' stroke-width='2'/>"}
     ];
     const HOSPITAL_CASES = [
       ["ent-ped", "中耳炎・難聴の評価と小児の全身管理", "聴力評価が必要な児の紹介先、検査後に情報を返す相手を決める。"],
@@ -191,7 +227,13 @@
       ["psy-neuro", "脳神経外科入院中の精神症状", "術前後の状態変化と検査所見をまとめ、支援担当を確認する。"],
       ["ortho-psy", "運動器疾患と慢性疼痛", "疼痛による生活への影響とリハビリ・心理支援の目標を共有する。"],
       ["resp-derm", "アトピー性疾患を伴う喘息", "皮膚症状と呼吸器症状、両科で処方する薬剤を共有する。"],
-      ["neuro-plas", "頭皮・頭蓋領域の再建", "頭蓋内病変の治療と頭皮・軟部組織の再建計画を共有する。"]
+      ["neuro-plas", "頭皮・頭蓋領域の再建", "頭蓋内病変の治療と頭皮・軟部組織の再建計画を共有する。"],
+      ["general-uro", "原因未確定の血尿・排尿症状の初診と専門評価", "初診時の所見と検査結果を引き継ぎ、尿路の専門評価後に結果を返す相手を決める。"],
+      ["nephro-uro", "血尿・水腎症の腎機能評価と尿路評価", "腎機能と尿路画像の情報を共有し、継続管理の担当を相談する。"],
+      ["obgyn-uro", "骨盤底症状と排尿障害", "本人の困りごとと両科の診察所見を共有し、検査・治療後のフォロー先を相談する。"],
+      ["general-endo", "体重変化や倦怠感の診断と内分泌評価", "経過、服薬、初診時の検査結果を引き継ぎ、専門評価後の再診先を確かめる。"],
+      ["general-neurology", "歩行の変化・しびれの総合評価と専門診察", "発症時期と経過、神経学的所見、専門評価後の窓口を共有する。"],
+      ["general-gi", "原因不明の腹部症状と消化管精査への引き継ぎ", "消化管精査の目的と既に行った検査を共有し、検査後に診療を引き継ぐ担当を決める。"]
     ];
     const db = new Map();
     const casesByPair = new Map();
@@ -238,6 +280,13 @@
         const {from_id:a, to_id:b, rejection_score:score, breakdown, rationale} = r;
         const key = a+":"+b;
         if (!Object.hasOwn(dept,a) || !Object.hasOwn(dept,b) || a===b || checked.has(key)) throw Error("診療科または方向を確認してください。");
+        if (typeof rationale !== "string" || !rationale.trim()) throw Error("確認事項が不足しています。");
+        if (!["assessed","unassessed"].includes(r.status)) throw Error("評価状態が不明です。");
+        if (r.status==="unassessed") {
+          if ([score,r.reverse_score,r.asymmetry_gap,breakdown].some(v=>v!==null)) throw Error("未評価の行に配点が含まれています。");
+          checked.set(key,{score:null, values:null, rationale, reverse:null, gap:null});
+          continue;
+        }
         if (!breakdown || typeof rationale !== "string" || !rationale.trim()) throw Error("内訳または説明が不足しています。");
         const values = factors.map(([k,,max]) => {
           const value = breakdown[k];
@@ -249,15 +298,21 @@
       }
       for (const [a,b] of allPairs) {
         const ab=checked.get(a+":"+b), ba=checked.get(b+":"+a);
-        if (!ab || !ba || ab.reverse!==ba.score || ba.reverse!==ab.score || [ab,ba].some(x=>x.gap!==Math.abs(ab.score-ba.score))) {
+        if (!ab || !ba || (ab.score===null)!==(ba.score===null) || ab.reverse!==ba.score || ba.reverse!==ab.score || [ab,ba].some(x=>x.gap!==(ab.score===null?null:Math.abs(ab.score-ba.score)))) {
           throw Error("双方向データを確認してください。");
         }
       }
       return checked;
     }
     function item(a,b) { return db.get(a+":"+b); }
-    function maxScore(a,b) { return Math.max(item(a,b).score,item(b,a).score); }
-    function gap(a,b) { return Math.abs(item(a,b).score-item(b,a).score); }
+    function maxScore(a,b) { return item(a,b).score===null ? null : Math.max(item(a,b).score,item(b,a).score); }
+    function gap(a,b) { return item(a,b).gap; }
+    function sortScores(a,b,descending=true) {
+      if (a===null || b===null) return Number(a===null)-Number(b===null);
+      return descending ? b-a : a-b;
+    }
+    function scoreText(score) { return score===null ? "未評価" : score+"点"; }
+    function scoreColor(score) { return score===null ? "#77828a" : tiers[tier(score)].color; }
     function tier(s) { return tiers.filter(t=>s>=t.min).length-1; }
     function band(s) {
       const i=tier(s);
@@ -265,7 +320,7 @@
     }
     function pairName(a,b) { return dept[a].short+" × "+dept[b].short; }
     function caseFor(a,b) { return casesByPair.get(pairKey(a,b)); }
-    function options() { return '<option value="">全16診療科</option>'+DEPARTMENTS.map(d=>'<option value="'+d.id+'">'+d.name+'</option>').join(""); }
+    function options() { return '<option value="">全18診療科</option>'+DEPARTMENTS.map(d=>'<option value="'+d.id+'">'+d.name+'</option>').join(""); }
     function pairButton(a,b,label) { return '<button type="button" data-pair="'+a+':'+b+'">'+esc(label)+'</button>'; }
     function breakdown(a,b) {
       const ab=item(a,b), ba=item(b,a);
@@ -276,7 +331,7 @@
     function gauge(a,b) {
       const s=item(a,b).score;
       return '<div><div class="headrow"><span>'+dept[a].short+'側から見た'+dept[b].short+'</span><span class="score">'+s+' / 100 '+band(s)+'</span></div>'+
-        '<div class="track"><span style="width:'+s+'%;background:'+tiers[tier(s)].color+'"></span></div></div>';
+        '<div class="track"><span style="width:'+s+'%;background:'+scoreColor(s)+'"></span></div></div>';
     }
     function detail(a,b) {
       const c=caseFor(a,b);
@@ -287,6 +342,11 @@
           c.action+'</p><p class="note">診療体制に応じた例です。施設での紹介頻度や連携効果は別途確認します。</p>'+
           '<p><a href="docs/research_report.md">病院の事例と資料の扱い</a></p>';
       }
+      if (item(a,b).score===null) {
+        return title+'<p class="pill unscored">外来の重複は未評価</p><h3>外来で確認すること</h3><p>'+esc(item(a,b).rationale)+
+          '</p><p class="note">主科を新設・再定義した組み合わせは未採点です。施設で実施する診療内容を選ぶと、共通点や紹介の接点を確認できます。</p>'+
+          '<button type="button" data-facility-pair="'+a+':'+b+'">この2科で施設の比較を始める</button>';
+      }
       return title+'<div class="stack">'+gauge(a,b)+gauge(b,a)+'</div><p class="note">同じ場所に相手科が加わる設定で、自科の外来とどれだけ重なりうるかを方向別に見ています。</p>'+
         '<div class="inset"><h3>外来での接点・確認事項</h3><p>'+esc(item(a,b).rationale)+'</p></div>'+breakdown(a,b)+
         '<p class="note">4項目の配点は編集上の仮定です。診療科の意向、患者の流出率、協働の成果を測定した値ではありません。</p>';
@@ -295,6 +355,9 @@
       return allPairs.filter(([a,b])=>{
         if (state.focus && a!==state.focus && b!==state.focus) return false;
         if (state.mode==="hospital") return !!caseFor(a,b);
+        const score=maxScore(a,b);
+        if (state.filter==="unassessed") return score===null;
+        if (score===null) return state.filter==="all";
         if (state.filter==="high") return maxScore(a,b)>=65;
         if (state.filter==="low") return maxScore(a,b)<35;
         if (state.filter==="gap") return gap(a,b)>=20;
@@ -314,17 +377,17 @@
         const p=positions[a],q=positions[b];
         const start=state.focus===b?b:a, end=start===a?b:a;
         const s=state.focus ? (state.direction==="out"?item(start,end):item(end,start)).score : maxScore(a,b);
-        const color=isClinic?tiers[tier(s)].color:"#28658a";
+        const color=isClinic?scoreColor(s):"#28658a";
         const route='M '+p.x+' '+p.y+' Q '+((p.x+q.x)/2*.80+410*.20)+' '+((p.y+q.y)/2*.80+325*.20)+' '+q.x+' '+q.y;
         return '<g class="map-edge" data-graph-pair="'+a+':'+b+'"><title>'+pairName(a,b)+'</title><path d="'+route+'" fill="none" stroke="transparent" stroke-width="10"/>'+
-          '<path d="'+route+'" fill="none" stroke="'+color+'" stroke-width="'+(sel?4:1.4)+'" opacity="'+(sel?1:state.focus?.60:.18)+'"/></g>';
+          '<path d="'+route+'" fill="none" stroke="'+color+'" stroke-dasharray="'+(isClinic&&s===null?"4 5":"none")+'" stroke-width="'+(sel?4:1.4)+'" opacity="'+(sel?1:state.focus?.60:.18)+'"/></g>';
       }).join("");
       const nodes=DEPARTMENTS.map(d=>{
         const p=positions[d.id], focus=state.focus===d.id, selected=state.selected.includes(d.id);
         let badge="";
         if (isClinic && state.focus && !focus) {
           const s=(state.direction==="out"?item(state.focus,d.id):item(d.id,state.focus)).score;
-          badge='<g transform="translate(42,-19)"><rect x="-13" y="-9" width="26" height="18" rx="8" fill="white" stroke="'+tiers[tier(s)].color+'"/><text text-anchor="middle" dominant-baseline="central" font-size="11" fill="'+tiers[tier(s)].color+'">'+s+'</text></g>';
+          badge='<g transform="translate(42,-19)"><rect x="-13" y="-9" width="26" height="18" rx="8" fill="white" stroke="'+scoreColor(s)+'"/><text text-anchor="middle" dominant-baseline="central" font-size="11" fill="'+scoreColor(s)+'">'+(s===null?'未':s)+'</text></g>';
         }
         return '<g class="map-node" data-dept="'+d.id+'" tabindex="0" role="button" aria-label="'+d.name+'を選択" transform="translate('+p.x+','+p.y+')"><title>'+d.name+'</title>'+
           '<rect x="-59" y="-19" width="118" height="38" rx="8" stroke="'+(focus||selected?d.color:"#bccbd7")+'" stroke-width="'+(focus||selected?2.5:1.3)+'" fill="'+(focus?d.color:"#ffffff")+'"/>'+
@@ -343,9 +406,9 @@
       $("dir-label").hidden=!clinic || !state.focus;
       $("network-title").textContent=clinic?"診療科ごとの外来の重なり":"病院内で協働する場面";
       $("network-note").textContent=clinic
-        ? '表示中 '+pairs.length+' 組。線は方向別の点数の高い側で色分けしています。診療科を選ぶと、その科の視点で確認できます。'
+        ? '表示中 '+pairs.length+' 組。線は方向別の点数の高い側で色分けしています。診療科を選ぶと、その科の視点で確認できます。灰色の破線は未評価です。'
         : '連携例を収載した組み合わせに線を表示します。表示中 '+pairs.length+' 組。';
-      if (clinic && state.focus) $("network-note").textContent='表示中 '+pairs.length+' 組。線と各科のラベルは、上で選んだ方向の外来モデル点です。';
+      if (clinic && state.focus) $("network-note").textContent='表示中 '+pairs.length+' 組。線と各科のラベルは、上で選んだ方向の外来モデル点です。「未」は未評価です。';
       $("spotlights").innerHTML=examples.map(([x,y])=>pairButton(x,y,dept[x].tiny+" × "+dept[y].tiny)).join("");
       renderGraph(pairs);
       $("map-detail").innerHTML=available ? detail(a,b) : '<h2>該当する組み合わせがありません</h2><p>表示条件または診療科を変更してください。</p>';
@@ -353,9 +416,9 @@
       if (state.focus) {
         const f=state.focus;
         const others=pairs.map(([a,b])=>a===f?b:a);
-        if (clinic) others.sort((a,b)=>state.direction==="out"?item(f,b).score-item(f,a).score:item(b,f).score-item(a,f).score);
+        if (clinic) others.sort((a,b)=>state.direction==="out"?sortScores(item(f,a).score,item(f,b).score):sortScores(item(a,f).score,item(b,f).score));
         $("dept-list").innerHTML='<h2>'+dept[f].short+'から関係をたどる</h2><div class="actions">'+others.map(o=>{
-          const value=clinic?(state.direction==="out"?item(f,o).score:item(o,f).score)+'点':caseFor(f,o).topic;
+          const value=clinic?scoreText(state.direction==="out"?item(f,o).score:item(o,f).score):caseFor(f,o).topic;
           return '<button data-graph-pair="'+f+':'+o+'">'+dept[o].short+' · '+value+'</button>';
         }).join("")+'</div>';
       }
@@ -363,16 +426,16 @@
     function renderHeat() {
       const clinic=state.mode==="clinic";
       $("heat-title").textContent=clinic?"外来の重複の見立て":"院内連携の事例一覧";
-      $("heat-note").textContent=clinic?"行は先にいる診療科、列は加わる診療科です。セルを選ぶと逆向きの点数と内訳を確認できます。":"「例」は院内連携の事例を収載しています。「未」は未収載です。セルを選ぶと詳細が開きます。";
-      $("heat-legend").innerHTML=clinic?tiers.map((t,i)=>'<span class="pill v'+i+'">'+t.min+'–'+(i<4?tiers[i+1].min-1:100)+' '+t.label+'</span>').join(""):"";
+      $("heat-note").textContent=clinic?"行は先にいる診療科、列は加わる診療科です。セルを選ぶと逆向きの点数と内訳を確認できます。「未」は未評価です。":"「例」は院内連携の事例を収載しています。「未」は未収載です。セルを選ぶと詳細が開きます。";
+      $("heat-legend").innerHTML=clinic?tiers.map((t,i)=>'<span class="pill v'+i+'">'+t.min+'–'+(i<4?tiers[i+1].min-1:100)+' '+t.label+'</span>').join("")+'<span class="pill unscored">未 · 未評価</span>':"";
       const header='<thead><tr><th scope="col">'+(clinic?'先行 ＼ 候補':'科 ＼ 科')+'</th>'+DEPARTMENTS.map(d=>'<th scope="col" title="'+d.name+'">'+d.tiny+'</th>').join("")+'</tr></thead>';
       const body=DEPARTMENTS.map(row=>'<tr><th scope="row">'+row.short+'</th>'+DEPARTMENTS.map(col=>{
         if (row.id===col.id) return '<td>—</td>';
         const a=row.id,b=col.id,s=item(a,b).score;
         const active=a===state.selected[0]&&b===state.selected[1];
-        const label=clinic?s:(caseFor(a,b)?'例':'未');
-        const tooltip=clinic?row.name+'側から見た'+col.name+'の外来の重複 '+s+'点':pairName(a,b)+(caseFor(a,b)?'の連携例':'は未収載');
-        return '<td><button type="button" title="'+tooltip+'" aria-label="'+tooltip+'" class="'+(clinic?'v'+tier(s):'')+(active?' current':'')+'" data-cell="'+a+':'+b+'">'+label+'</button></td>';
+        const label=clinic?(s===null?'未':s):(caseFor(a,b)?'例':'未');
+        const tooltip=clinic?row.name+'側から見た'+col.name+'の外来の重複 '+scoreText(s):pairName(a,b)+(caseFor(a,b)?'の連携例':'は未収載');
+        return '<td><button type="button" title="'+tooltip+'" aria-label="'+tooltip+'" class="'+(clinic?(s===null?'unscored':'v'+tier(s)):'')+(active?' current':'')+'" data-cell="'+a+':'+b+'">'+label+'</button></td>';
       }).join("")+'</tr>').join("");
       $("heatmap-table").innerHTML=header+'<tbody>'+body+'</tbody>';
       $("heatmap-cell-detail").innerHTML=detail(...state.selected);
@@ -388,14 +451,14 @@
         return terms.join(" ").toLowerCase().includes(q);
       });
       if (clinic) {
-        list.sort((p,q)=>state.sort==="gap"?gap(...q)-gap(...p):state.sort==="min"?maxScore(...p)-maxScore(...q):maxScore(...q)-maxScore(...p));
+        list.sort((p,q)=>state.sort==="gap"?sortScores(gap(...p),gap(...q)):sortScores(maxScore(...p),maxScore(...q),state.sort!=="min"));
       }
       $("matrix-title").textContent=clinic?"外来の重複をペアで比較":"院内連携の事例を探す";
       $("matrix-count").textContent=list.length+' 組';
       $("sort-label").hidden=!clinic;
       $("matrix-list").innerHTML=list.length ? list.map(([a,b])=>{
         const c=caseFor(a,b);
-        const summary=clinic ? '<span>'+dept[a].tiny+'側 '+item(a,b).score+' ／ '+dept[b].tiny+'側 '+item(b,a).score+' · 方向差 '+gap(a,b)+'</span>' : '<span>'+c.topic+'</span>';
+        const summary=clinic && item(a,b).score===null ? '<span class="pill unscored">未評価</span>' : clinic ? '<span>'+dept[a].tiny+'側 '+item(a,b).score+' ／ '+dept[b].tiny+'側 '+item(b,a).score+' · 方向差 '+gap(a,b)+'</span>' : '<span>'+c.topic+'</span>';
         return '<details class="pair-row"><summary>'+pairName(a,b)+'　'+summary+'</summary><p>'+
           (clinic?esc(item(a,b).rationale):c.action)+'</p>'+pairButton(a,b,'このペアを関係図で開く')+'</details>';
       }).join(""):'<p>条件に一致する組み合わせがありません。</p>';
@@ -426,12 +489,22 @@
         }).join("");
         return;
       }
-      pairs.sort((p,q)=>maxScore(...q)-maxScore(...p));
-      const [p,q]=pairs[0], mean=Math.round(pairs.reduce((sum,p)=>sum+maxScore(...p),0)/pairs.length);
-      $("sim-heading").textContent='先に話し合いたい組み合わせ';
-      $("sim-summary").textContent='全'+pairs.length+'組のうち、モデル上で最も重なりが大きいのは'+pairName(p,q)+'（高い側 '+maxScore(p,q)+'点）です。どちらかが65点以上の組は '+pairs.filter(p=>maxScore(...p)>=65).length+' / '+pairs.length+' 組、各組の高い側を取った平均は'+mean+'点です。地域需要、紹介の利点や患者の利便性は別に検討します。';
-      $("sim-pairs").innerHTML=pairs.map(([a,b])=>'<details class="pair-row"><summary>'+pairName(a,b)+'　'+dept[a].tiny+'側 '+item(a,b).score+' ／ '+dept[b].tiny+'側 '+item(b,a).score+'</summary><p>'+esc(item(a,b).rationale)+'</p>'+
-        '<button type="button" data-open-cell="'+a+':'+b+'">両方向の内訳を開く</button></details>').join("");
+      const known=pairs.filter(p=>maxScore(...p)!==null).sort((p,q)=>maxScore(...q)-maxScore(...p));
+      const unknown=pairs.filter(p=>maxScore(...p)===null);
+      $("sim-heading").textContent="選んだ組み合わせの確認事項";
+      let summary="全"+pairs.length+"組のうち採点済み "+known.length+"組、未評価 "+unknown.length+"組。";
+      if (known.length) {
+        const mean=Math.round(known.reduce((sum,p)=>sum+maxScore(...p),0)/known.length);
+        const lead=known[0];
+        summary+="採点済みの中で高い側の最大値は "+pairName(...lead)+"（"+maxScore(...lead)+"点）。65点以上は "+known.filter(p=>maxScore(...p)>=65).length+" / "+known.length+" 組、高い側の平均は "+mean+"点です。";
+      } else summary+="この選択には集計できる点数がありません。";
+      $("sim-summary").textContent=summary;
+      $("sim-pairs").innerHTML=[...known,...unknown].map(([a,b])=>{
+        const ab=item(a,b), ba=item(b,a);
+        const label=ab.score===null?"未評価":dept[a].tiny+"側 "+ab.score+" ／ "+dept[b].tiny+"側 "+ba.score;
+        return '<details class="pair-row"><summary>'+pairName(a,b)+'　'+label+'</summary><p>'+esc(ab.rationale)+'</p>'+
+          '<button type="button" data-open-cell="'+a+':'+b+'">ペアの詳細を開く</button></details>';
+      }).join("");
     }
     function selectFirstVisible() {
       const pairs=visiblePairs();
@@ -445,13 +518,20 @@
       if (state.view==="sim" && state.owner==="shared") {
         $("scope-note").textContent="同じ法人内の診療連携を考えるために、患者の受診経路と検査・診療枠について、診療科ごとの協議事項を表示します。";
       }
+      if (state.view==="facility") $("scope-note").textContent="主科は複数選択できます。専門領域・外来・診療機能を施設ごとに指定し、患者がどこで診断・治療・継続診療を受けるかを比較します。";
       for (const el of document.querySelectorAll("[data-mode]")) el.setAttribute("aria-pressed",String(el.dataset.mode===state.mode));
       for (const el of document.querySelectorAll("[data-view]")) {
         const v=el.dataset.view;
-        el.hidden=!clinic && v==="sim";
+        el.hidden=!clinic && (v==="sim" || v==="facility");
         if (v===state.view) el.setAttribute("aria-current","page"); else el.removeAttribute("aria-current");
         $("view-"+v+"-container").hidden=v!==state.view;
       }
+      if (state.view==="facility" && location.hash!=="#facilities") {
+        try { history.replaceState(null,"","#facilities"); } catch { /* Local preview may restrict URL changes. */ }
+      } else if (state.view!=="facility" && location.hash==="#facilities") {
+        try { history.replaceState(null,"",location.pathname+location.search); } catch { /* Local preview may restrict URL changes. */ }
+      }
+      if (state.view==="facility") renderFacility();
       if (state.view==="map") renderMap();
       if (state.view==="heatmap") renderHeat();
       if (state.view==="matrix") renderList();
@@ -471,10 +551,19 @@
       const d=el.dataset;
       if (d.mode) {
         state.mode=d.mode;
-        if (state.mode==="hospital" && state.view==="sim") state.view="map";
+        if (state.mode==="hospital" && ["sim","facility"].includes(state.view)) state.view="map";
         if (state.view==="map") selectFirstVisible();
       } else if (d.view) {
         state.view=d.view; if (state.view==="map") selectFirstVisible();
+      } else if (d.facilityPair) {
+        const [a,b]=d.facilityPair.split(":");
+        if (hasFacilityInput()) {
+          state.view="facility"; render();
+          $("facility-message").textContent="入力済みの施設設定を表示しています。新しい組み合わせを試すには、主科を編集してください。";
+          return;
+        }
+        facility.sides[0].departments=[a]; facility.sides[1].departments=[b];
+        state.view="facility"; saveFacility(); render(); return;
       } else if (d.graphPair) {
         state.selected=d.graphPair.split(":");
       } else if (d.dept) {
@@ -510,8 +599,161 @@
     $("matrix-search").oninput=e=>{state.matrixQuery=e.target.value; renderList();};
     $("matrix-sort").onchange=e=>{state.sort=e.target.value; renderList();};
     $("ownership").onchange=e=>{state.owner=e.target.value; render();};
-    function start(rows) {
+    let facilityCatalog;
+    const storageKey="kamoku-aishou.facilities.v1";
+    const comparisonExamples=[
+      ["診断・紹介を中心とする内科 × 継続治療を担う内科","diagnostic_clinic","primary_care"],
+      ["総合内科 × 泌尿器科","diagnostic_clinic","community_urology"],
+      ["小児の急性症状を扱う耳鼻科 × 小児科","pediatric_ent","child_clinic"],
+      ["聴覚・補聴器中心の耳鼻科 × 小児科","hearing_clinic","child_clinic"],
+      ["気管食道領域の耳鼻科 × 睡眠・禁煙外来の呼吸器内科","swallow_clinic","sleep_respiratory"]
+    ];
+    function blankSide() { return {name:"",departments:[],features:[]}; }
+    function blankFacility() { return {active:0, owner:"separate", sides:[blankSide(),blankSide()]}; }
+    let facility=blankFacility();
+    function hasFacilityInput() {
+      return facility.sides.some(side=>side.name || side.departments.length || side.features.length);
+    }
+    function validateCatalog(data) {
+      if (!data || !Array.isArray(data.features) || !Array.isArray(data.presets) || !data.features.length || !data.presets.length) throw Error("施設カタログが不正です。");
+      const names=new Set(), presetIds=new Set(), idPattern=/^[a-z][a-z0-9_]*$/;
+      for (const f of data.features) {
+        if (!f || typeof f.id!=="string" || !idPattern.test(f.id) || names.has(f.id) || !["専門領域","専門外来","診療機能"].includes(f.kind) ||
+          ![f.label,f.description,f.question].every(t=>typeof t==="string" && t.trim())) throw Error("施設項目が不正です。");
+        names.add(f.id);
+      }
+      for (const p of data.presets) {
+        if (!p || typeof p.id!=="string" || !idPattern.test(p.id) || presetIds.has(p.id) || typeof p.label!=="string" || !p.label.trim() ||
+          !Array.isArray(p.departments) || !p.departments.length || !p.departments.every(d=>Object.hasOwn(dept,d)) ||
+          !Array.isArray(p.features) || !p.features.every(f=>names.has(f))) throw Error("施設例が不正です。");
+        presetIds.add(p.id);
+      }
+    }
+    function saveFacility() {
+      try { localStorage.setItem(storageKey,JSON.stringify(facility)); }
+      catch { $("facility-save-note").textContent="この環境では保存できません。現在のページ内で入力内容を保持します。"; }
+    }
+    function restoreFacility() {
+      try {
+        const saved=JSON.parse(localStorage.getItem(storageKey));
+        if (!saved || !Array.isArray(saved.sides) || saved.sides.length!==2) return;
+        const featureIds=new Set(facilityCatalog.features.map(f=>f.id));
+        const keep=(ids,valid)=>Array.isArray(ids)?[...new Set(ids.filter(valid))]:[];
+        const sides=saved.sides.map(side=>({
+          name:typeof side?.name==="string"?side.name.slice(0,60):"",
+          departments:keep(side?.departments,id=>Object.hasOwn(dept,id)),features:keep(side?.features,id=>featureIds.has(id))
+        }));
+        facility={active:saved.active===1?1:0,owner:saved.owner==="shared"?"shared":"separate",sides};
+      } catch { facility=blankFacility(); }
+    }
+    function sideTitle(i) {
+      const suffix=facility.sides[i].name.trim();
+      return '施設'+(i===0?'A':'B')+(suffix?'（'+suffix+'）':'');
+    }
+    function choice(type,id,label,selected,description="") {
+      return '<label'+(description?' title="'+esc(description)+'"':'')+'><input type="checkbox" data-setting="'+type+'" value="'+esc(id)+'"'+(selected.includes(id)?' checked':'')+'>'+esc(label)+'</label>';
+    }
+    function applyPreset(side,preset) {
+      if (!preset) return;
+      side.departments=preset.departments.slice(); side.features=preset.features.slice();
+    }
+    function namedList(labels) { return labels.length ? labels.map(esc).join('、') : '該当する選択なし'; }
+    function drawSideTabs() {
+      facility.sides.forEach((s,i)=>{
+        const element=$(i===0?"facility-side-a":"facility-side-b");
+        element.setAttribute("aria-pressed",String(i===facility.active));
+        element.innerHTML='<strong>'+esc(sideTitle(i))+'</strong><small>'+
+          (s.departments.length?s.departments.map(id=>dept[id].short).join('・'):'主科を選択')+' ／ 選択項目 '+s.features.length+'件</small>';
+      });
+    }
+    function renderFacility() {
+      const side=facility.sides[facility.active];
+      drawSideTabs();
+      $("facility-editor-title").textContent=sideTitle(facility.active)+" の入力";
+      $("facility-name").value=side.name; $("facility-owner").value=facility.owner;
+      const ids=facilityCatalog.presets.map(p=>p.id);
+      const examples=comparisonExamples.filter(([,a,b])=>ids.includes(a)&&ids.includes(b));
+      const exampleSelect=$("facility-example"), previousExample=exampleSelect.value;
+      exampleSelect.innerHTML='<option value="">選択してください</option>'+examples.map(([label,a,b])=>'<option value="'+a+':'+b+'">'+esc(label)+'</option>').join("");
+      exampleSelect.value=previousExample;
+      $("apply-example").disabled=!exampleSelect.value;
+      const presetSelect=$("facility-preset");
+      presetSelect.innerHTML='<option value="">この施設の入力例を選択</option>'+facilityCatalog.presets.map(p=>'<option value="'+p.id+'">'+esc(p.label)+'</option>').join("");
+      $("apply-preset").disabled=true;
+      $("facility-depts").innerHTML=DEPARTMENTS.map(d=>choice("departments",d.id,d.name,side.departments)).join("");
+      $("facility-features").innerHTML=["専門領域","専門外来","診療機能"].map(kind=>'<fieldset><legend>'+kind+'</legend><div class="choice-list">'+
+        facilityCatalog.features.filter(f=>f.kind===kind).map(f=>choice("features",f.id,f.label,side.features,f.description)).join("")+'</div></fieldset>').join("");
+      renderFacilityResults();
+    }
+    function renderFacilityResults() {
+      const [a,b]=facility.sides;
+      const rows=[{title:"主な診療科",options:DEPARTMENTS.map(d=>({id:d.id,label:d.name})),field:"departments"},
+        ...["専門領域","専門外来","診療機能"].map(kind=>({title:kind,options:facilityCatalog.features.filter(f=>f.kind===kind),field:"features"}))];
+      const groups=[[true,true,"両施設で選択"],[true,false,"Aのみで選択"],[false,true,"Bのみで選択"]];
+      function groupLabels(options,field,yesA,yesB) {
+        return options.filter(k=>a[field].includes(k.id)===yesA && b[field].includes(k.id)===yesB).map(k=>k.label);
+      }
+      const table='<div class="scroll"><table><thead><tr><th>分類</th>'+groups.map(x=>'<th>'+x[2]+'</th>').join("")+'</tr></thead><tbody>'+
+        rows.map(r=>'<tr><th>'+r.title+'</th>'+groups.map(([x,y])=>'<td>'+namedList(groupLabels(r.options,r.field,x,y))+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+      const unknown='<details><summary>両施設とも未指定の項目を見る</summary>'+rows.map(r=>'<p><strong>'+r.title+'</strong>　'+namedList(groupLabels(r.options,r.field,false,false))+'</p>').join("")+'</details>';
+      const topics=facilityCatalog.features.filter(f=>a.features.includes(f.id)||b.features.includes(f.id));
+      const ownerMessage=facility.owner==="shared"
+        ? "同じ法人での協議事項"
+        : "独立した施設間での協議事項";
+      const ownerQuestion=facility.owner==="shared"
+        ? "予約枠と検査結果をどこまで共有できますか。法人内で待ち時間と同じ検査の繰り返しをどう確認しますか。"
+        : "各施設が受ける初診と紹介の条件、患者への受診先の案内、紹介後の結果を返す時期をどう決めますか。";
+      const q=topics.map(f=>'<li><strong>'+esc(f.label)+'</strong>　'+esc(f.question)+'</li>').join("");
+      const handoff=(a.features.includes("diagnostic_workup") && b.features.includes("longitudinal_care")) ||
+        (b.features.includes("diagnostic_workup") && a.features.includes("longitudinal_care"))
+        ? '<p>診断と継続診療を別施設が担当する場合、治療を始める医師、診断結果を説明する担当、再評価を依頼する条件を確認します。</p>' : "";
+      $("facility-results").innerHTML='<p class="note">'+esc(sideTitle(0))+' と '+esc(sideTitle(1))+'。片側だけの選択は、相手施設では未指定という意味です。</p>'+
+        table+unknown+'<div class="inset"><h3>'+ownerMessage+'</h3><p>'+ownerQuestion+'</p>'+handoff+'</div>'+
+        (q?'<h3>選択した項目から確認したいこと</h3><ul>'+q+'</ul>':'<p>専門領域・外来・診療機能を選ぶと、その内容に沿った確認事項が表示されます。</p>');
+    }
+    $("view-facility-container").addEventListener("click",e=>{
+      const button=e.target.closest("button");
+      if (!button || !facilityCatalog) return;
+      $("facility-message").textContent="";
+      if (button.hasAttribute("data-side")) {
+        facility.active=Number(button.dataset.side);
+      } else if (button.id==="apply-preset") {
+        applyPreset(facility.sides[facility.active],facilityCatalog.presets.find(p=>p.id===$("facility-preset").value));
+      } else if (button.id==="apply-example") {
+        const ids=$("facility-example").value.split(":");
+        ids.forEach((id,i)=>applyPreset(facility.sides[i],facilityCatalog.presets.find(p=>p.id===id)));
+      } else if (button.id==="reset-facility") {
+        facility=blankFacility(); $("facility-example").value=""; $("facility-message").textContent="両施設の設定をリセットしました。";
+      } else return;
+      saveFacility(); renderFacility();
+    });
+    $("view-facility-container").addEventListener("change",e=>{
+      const el=e.target;
+      if (el.id==="facility-example") { $("apply-example").disabled=!el.value; return; }
+      if (el.id==="facility-preset") { $("apply-preset").disabled=!el.value; return; }
+      if (el.id==="facility-owner") facility.owner=el.value;
+      else if (el.dataset.setting) {
+        const side=facility.sides[facility.active], field=el.dataset.setting;
+        side[field]=el.checked?[...new Set([...side[field],el.value])]:side[field].filter(id=>id!==el.value);
+      } else return;
+      $("facility-message").textContent="";
+      saveFacility(); drawSideTabs(); renderFacilityResults();
+    });
+    $("facility-name").addEventListener("input",e=>{
+      facility.sides[facility.active].name=e.target.value;
+      $("facility-editor-title").textContent=sideTitle(facility.active)+" の入力";
+      saveFacility(); drawSideTabs(); renderFacilityResults();
+    });
+    window.addEventListener("hashchange",()=>{
+      if (!db.size) return;
+      if (location.hash==="#facilities") { state.mode="clinic"; state.view="facility"; render(); }
+      else if (state.view==="facility") { state.view="map"; selectFirstVisible(); render(); }
+    });
+    function start(rows,catalog) {
+      if (location.hash==="#facilities") { state.mode="clinic"; state.view="facility"; }
       const records=validate(rows);
+      validateCatalog(catalog);
+      facilityCatalog=catalog; restoreFacility();
       db.clear();
       records.forEach((v,k)=>db.set(k,v));
       $("map-dept").innerHTML=options(); $("matrix-dept").innerHTML=options();
@@ -522,22 +764,32 @@
       $("load-status").textContent=message;
       $("local-label").hidden=false;
     }
+    let localRows=null, localCatalog=null;
+    function acceptLocal(data) {
+      if (Array.isArray(data)) { validate(data); localRows=data; }
+      else { validateCatalog(data); localCatalog=data; }
+    }
     $("local-data").addEventListener("change",async e=>{
-      const file=e.target.files[0]; if (!file) return;
-      try { start(JSON.parse(await file.text())); }
-      catch { showLoadError("240方向の点数・逆向きの値・内訳がそろった同梱JSONを選択してください。"); }
+      try {
+        for (const file of e.target.files) acceptLocal(JSON.parse(await file.text()));
+        if (localRows && localCatalog) start(localRows,localCatalog);
+        else showLoadError(localRows?"続いて facility_catalog.json を選択してください。":"続いて rejection_scores_16x16.json を選択してください。");
+      } catch { showLoadError("データを確認できません。同じ版のスコアJSONと施設カタログを選択してください。"); }
       e.target.value="";
     });
     async function loadData() {
       if (location.protocol==="file:") {
-        showLoadError("ローカルファイルで閲覧する場合は、同じプロジェクトのデータを選択してください。");
+        showLoadError("同じプロジェクトの data フォルダから JSON を2件選択してください。");
         return;
       }
       try {
-        const response=await fetch("data/rejection_scores_16x16.json");
-        if (!response.ok) throw Error("データを取得できません。");
-        start(await response.json());
-      } catch { showLoadError("データを読み込めませんでした。再読み込みするか、同梱のJSONを選択してください。"); }
+        const [rows,catalog]=await Promise.all(["rejection_scores_16x16.json","facility_catalog.json"].map(async filename=>{
+          const response=await fetch("data/"+filename);
+          if (!response.ok) throw Error("データを取得できません。");
+          return response.json();
+        }));
+        start(rows,catalog);
+      } catch { showLoadError("データを読み込めませんでした。再読み込みするか、同梱のスコアJSONと施設カタログを選択してください。"); }
     }
     loadData();
   </script>
