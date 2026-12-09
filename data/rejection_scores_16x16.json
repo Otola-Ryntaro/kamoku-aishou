@@ -1,0 +1,4890 @@
+[
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 92,
+    "reverse_score": 86,
+    "asymmetry_gap": 6,
+    "breakdown": {
+      "revenue_erosion_35": 32,
+      "complaint_overlap_25": 24,
+      "modality_disadvantage_25": 22,
+      "contract_friction_15": 14
+    },
+    "mall_judgment": "特に大きい",
+    "rationale": "小児の鼻症状・耳痛は双方の初診窓口になり得る。小児受診の構成比と、発熱外来、耳処置、聴力検査、予防接種の受け入れ枠を各施設で確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 3,
+    "reverse_score": 3,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠・授乳中の鼻症状や耳症状について、耳鼻咽喉科へ相談できる窓口と処方内容の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "長引く咳、鼻・副鼻腔の症状、睡眠時無呼吸で両科が関わる場合がある。鼻内所見・呼吸機能・睡眠検査の評価を担う施設と結果共有の方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "咽喉頭から食道にかけての飲み込みにくさなどで受診窓口が重なる場合がある。耳鼻咽喉科と消化器内科で可能な内視鏡評価と結果共有の手順を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 4,
+    "reverse_score": 3,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "めまい・失神の受診窓口と、睡眠時無呼吸の診療範囲を確認する。聴覚・前庭評価や循環器評価を依頼した際の結果返送先を決める。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 8,
+    "reverse_score": 5,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "腎疾患の診療中に耳鼻咽喉科の評価を求める場合の紹介経路を確認する。一般内科も担う腎臓内科では、急性上気道症状の受け入れ範囲も確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 18,
+    "reverse_score": 16,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "甲状腺結節の評価で接点がある。超音波検査、穿刺、内分泌機能のフォロー、手術相談をどこで受けられるかを整理する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 7,
+    "reverse_score": 7,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "膠原病に伴う口腔乾燥や耳鼻咽喉症状について、耳鼻咽喉科で可能な検査とリウマチ・膠原病内科への結果共有を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 4,
+    "reverse_score": 4,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "耳鳴や長引くめまいに睡眠・心理面の支援も必要な場合、耳科検査の所見を共有し、両科がどの症状をフォローするか相談する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 6,
+    "reverse_score": 6,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "転倒後に耳症状と運動器の症状をともに訴える場合など、両科が関わる事例を想定し、検査結果の共有先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 20,
+    "reverse_score": 18,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 6,
+      "complaint_overlap_25": 8,
+      "modality_disadvantage_25": 4,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "めまい・顔面神経症状が双方の初診窓口になり得る。聴覚・前庭検査と神経学的評価の依頼手順を整理する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 24,
+    "reverse_score": 18,
+    "asymmetry_gap": 6,
+    "breakdown": {
+      "revenue_erosion_35": 7,
+      "complaint_overlap_25": 9,
+      "modality_disadvantage_25": 6,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "めまい・顔面痛など双方が扱う訴えについて、画像検査を受けられる場所と、検査後の結果説明・継続診療の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 30,
+    "reverse_score": 42,
+    "asymmetry_gap": 12,
+    "breakdown": {
+      "revenue_erosion_35": 9,
+      "complaint_overlap_25": 11,
+      "modality_disadvantage_25": 6,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "小さい",
+    "rationale": "耳介・外耳道周囲の湿疹やアレルギー症状に接点がある。診療対象と、局所処置や皮膚病変の評価を依頼できる条件を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 14,
+    "reverse_score": 12,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 4,
+      "complaint_overlap_25": 5,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "耳介・顔面の小手術、術後変形や瘢痕の相談が接点になる。各施設の対応部位と手術後の診察先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 4,
+    "reverse_score": 44,
+    "asymmetry_gap": 40,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "花粉症の時期は鼻と眼の症状が一度に相談されることがある。鼻炎診療で対応する範囲、眼症状の紹介経路、季節ごとの予約余力を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "鼻症状、風邪、めまいは総合内科・総合診療と耳鼻咽喉科の双方に相談され得る。総合診療で初期評価を行う範囲と、耳処置・聴力検査・前庭評価を依頼できる時間帯を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ent",
+    "from_name": "耳鼻咽喉科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "主な診療対象は耳鼻咽喉領域と尿路で異なる。小児・高齢者など共通する通院層について、予約や移動の便益と実際の紹介需要を別々に確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 86,
+    "reverse_score": 92,
+    "asymmetry_gap": 6,
+    "breakdown": {
+      "revenue_erosion_35": 30,
+      "complaint_overlap_25": 24,
+      "modality_disadvantage_25": 18,
+      "contract_friction_15": 14
+    },
+    "mall_judgment": "特に大きい",
+    "rationale": "小児の鼻症状・耳痛は双方の初診窓口になり得る。小児受診の構成比と、発熱外来、耳処置、聴力検査、予防接種の受け入れ枠を各施設で確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "産後に母親の受診先と新生児・乳児の受診先が変わる。産科診療の有無と、小児科が新生児相談・乳児健診を受けられる時期を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "小児喘息や長引く咳の受診と成人診療への移行が接点になる。呼吸器内科の対象年齢と小児の呼吸機能検査に対応できる施設を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "小児の腹痛や便通異常で消化器評価を依頼する場合、消化器内科の対象年齢、小児対応の検査枠、院外の小児消化器施設への経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 2,
+    "reverse_score": 2,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "学校心臓検診の精査などで連携する場合は、小児の受け入れ年齢と心エコーなどの検査体制、結果の通知先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 3,
+    "reverse_score": 3,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "学校検尿後の精査や小児期からの腎疾患の診療移行について、受け入れ年齢と小児腎臓専門施設への紹介経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 10,
+    "reverse_score": 8,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "小さい",
+    "rationale": "小児から成人にかけての糖尿病・甲状腺疾患の継続診療が接点になる。小児内分泌の診療体制と成人診療へ引き継ぐ時期を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 3,
+    "reverse_score": 3,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児期発症の関節炎や膠原病の診療移行について、小児と成人の専門外来の対象年齢と受診の引き継ぎ方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 18,
+    "reverse_score": 14,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 7,
+      "modality_disadvantage_25": 4,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "思春期の発達・心理面の相談で窓口が重なり得る。児童精神科の対応範囲、予約待ちの期間、待機中の相談先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 3,
+    "reverse_score": 3,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児の外傷や運動器検診後の相談で紹介が生じ得る。小児整形に対応できる年齢、診療時間、院外の紹介先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 7,
+    "reverse_score": 7,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児期発症のてんかんや頭痛の成人移行時に接点がある。診療可能な年齢と、引き継ぎ時に必要な経過記録を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 4,
+    "reverse_score": 3,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児の頭部外傷などで相談できる施設は年齢や緊急度で異なる。地域の小児救急も含め、受け入れ可能な窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 22,
+    "reverse_score": 68,
+    "asymmetry_gap": 46,
+    "breakdown": {
+      "revenue_erosion_35": 6,
+      "complaint_overlap_25": 11,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "小児の湿疹・アトピー性皮膚炎は両科が扱うことがある。普段のスキンケア指導、専門評価の予約、治療経過の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 5,
+    "reverse_score": 10,
+    "asymmetry_gap": 5,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児の顔面外傷や瘢痕・先天異常の相談について、対応できる年齢と処置、その後のフォロー先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 3,
+    "reverse_score": 24,
+    "asymmetry_gap": 21,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "乳幼児健診後の視力・眼位の精査や眼症状の相談について、小児眼科検査の予約枠と健診側への報告方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "小児も受け入れる総合診療では発熱や家族単位の受診で接点が生じる。対象年齢、小児の急患枠、乳幼児健診・予防接種の分担を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ped",
+    "from_name": "小児科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "小児の排尿や尿路に関する相談を扱う場合、泌尿器科の小児受け入れ年齢と専門検査が必要な際の紹介先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 3,
+    "reverse_score": 3,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠・授乳中の鼻症状や耳症状について、耳鼻咽喉科へ相談できる窓口と処方内容の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "産後に母親の受診先と新生児・乳児の受診先が変わる。産科診療の有無と、小児科が新生児相談・乳児健診を受けられる時期を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "妊娠・授乳期の喘息や呼吸器症状を併診する場合、産科の受診先、呼吸器内科の予約枠、処方・経過の共有方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "下腹部症状や鉄欠乏の精査で、婦人科と消化器内科の評価が必要になる場合がある。検査結果の受け渡しと両科の予約経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 5,
+    "reverse_score": 4,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠期・更年期の動悸や血圧の相談で接点がある。産科を扱う施設かどうか、循環器検査を依頼した後の結果共有先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 6,
+    "reverse_score": 4,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠中や産後の蛋白尿・腎機能の相談について、産科管理の施設と腎臓内科の受け入れ条件、引き継ぎ時期を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 37,
+    "reverse_score": 22,
+    "asymmetry_gap": 15,
+    "breakdown": {
+      "revenue_erosion_35": 12,
+      "complaint_overlap_25": 13,
+      "modality_disadvantage_25": 8,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "中程度",
+    "rationale": "更年期症状と甲状腺症状の初期評価や、妊娠中の糖代謝管理で接点がある。分娩の取り扱いと専門外来の予約経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 10,
+    "reverse_score": 7,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "小さい",
+    "rationale": "膠原病を持つ方の妊娠前相談などで接点がある。産科・婦人科の診療範囲と、処方や経過を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 46,
+    "reverse_score": 20,
+    "asymmetry_gap": 26,
+    "breakdown": {
+      "revenue_erosion_35": 16,
+      "complaint_overlap_25": 15,
+      "modality_disadvantage_25": 9,
+      "contract_friction_15": 6
+    },
+    "mall_judgment": "中程度",
+    "rationale": "周産期のメンタルヘルスや月経周期に関連する気分症状で両科に相談が入る場合がある。受け入れ対象と、経過を共有する連絡先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 36,
+    "reverse_score": 14,
+    "asymmetry_gap": 22,
+    "breakdown": {
+      "revenue_erosion_35": 12,
+      "complaint_overlap_25": 11,
+      "modality_disadvantage_25": 10,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "中程度",
+    "rationale": "閉経後の骨の健康に関する相談を両科が受ける場合がある。骨密度測定の体制、結果説明、治療経過の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 9,
+    "reverse_score": 7,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "月経に関連する頭痛や神経疾患を伴う妊娠の相談について、両科の診療情報と処方内容を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 6,
+    "reverse_score": 3,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠中や産後に脳神経外科評価が必要になった場合を想定し、画像検査や院外の急性期対応を相談できる先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 38,
+    "reverse_score": 34,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 13,
+      "complaint_overlap_25": 11,
+      "modality_disadvantage_25": 8,
+      "contract_friction_15": 6
+    },
+    "mall_judgment": "中程度",
+    "rationale": "外陰部の皮膚症状や自由診療の一部で窓口が重なり得る。実際の診療メニューと、婦人科または皮膚科で評価する範囲を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 42,
+    "reverse_score": 24,
+    "asymmetry_gap": 18,
+    "breakdown": {
+      "revenue_erosion_35": 14,
+      "complaint_overlap_25": 12,
+      "modality_disadvantage_25": 9,
+      "contract_friction_15": 7
+    },
+    "mall_judgment": "中程度",
+    "rationale": "婦人科術後の瘢痕や外陰部の形成相談など、提供内容によって接点が変わる。各施設の手術範囲と術後の相談先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠中に眼症状で受診する場合などに、産科の経過と眼科の所見を共有する窓口を確認する。分娩を扱うかどうかで想定場面は変わる。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "月経や更年期に関連する訴え、妊娠中・産後の一般内科相談について、両科の外来対象と検査後の継続受診先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "obgyn",
+    "from_name": "産婦人科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "排尿症状や骨盤臓器脱などの相談で両科の対象が重なり得る。女性泌尿器・骨盤底の専門外来の有無と、処置や術後診療の担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "長引く咳、鼻・副鼻腔の症状、睡眠時無呼吸で両科が関わる場合がある。鼻内所見・呼吸機能・睡眠検査の評価を担う施設と結果共有の方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "小児喘息や長引く咳の受診と成人診療への移行が接点になる。呼吸器内科の対象年齢と小児の呼吸機能検査に対応できる施設を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "妊娠・授乳期の喘息や呼吸器症状を併診する場合、産科の受診先、呼吸器内科の予約枠、処方・経過の共有方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "長引く咳や嚥下に関連する症状などで呼吸器・消化器の両面を相談する場合がある。胸部と消化管の各評価を依頼する条件、結果を共有する窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "息切れや睡眠時無呼吸の相談で両科が関わる場合がある。呼吸機能検査と心エコーの実施先、検査後の継続受診窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "慢性の腎疾患に呼吸器症状が伴う場合など、腎機能・透析の情報と胸部画像・呼吸機能の評価結果を共有する経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖尿病などの通院中に睡眠時無呼吸や喘息を相談する場合、専門検査を依頼する窓口と継続診療を担う施設を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "膠原病に伴う肺病変の相談で、胸部画像・呼吸機能検査を受けられる場所と、経過を両科で共有する方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "息苦しさや睡眠の問題に心理面の相談も伴う場合、呼吸器の評価結果と継続して支援する内容を共有する方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "整形外科で手術やリハビリを予定する患者の呼吸器評価を相談する場合、必要な診療情報と結果返送の窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "神経筋疾患などで呼吸機能評価を相談する場合、検査設備のある施設と、検査後の呼吸・神経症状の経過を共有する手順を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "脳神経外科の術前・術後に呼吸器評価を依頼する場合や睡眠呼吸障害を相談する場合、各施設の対応範囲と検査・紹介枠を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "喘息などと皮膚症状が併存する場合、呼吸器内科が扱うアレルギー診療の範囲と、皮膚科での治療歴を共有する方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "形成外科の手術に関連して呼吸器疾患の評価を依頼する場合、手術の内容・日程と、利用できる検査・フォローの範囲を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "呼吸器疾患と眼所見を併せて評価する場合や眼症状の相談がある場合に、画像・眼科検査の結果をどこへ返すかを確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "急性の咳・発熱と慢性呼吸器疾患の定期診療で両科の受け入れが重なる場合がある。診療時間、呼吸機能検査の依頼先と結果返送を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "resp",
+    "from_name": "呼吸器内科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "泌尿器の手術を予定する患者が慢性呼吸器疾患を併せ持つ場合など、周術期に必要な呼吸器評価を依頼できる施設と連絡方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "咽喉頭から食道にかけての飲み込みにくさなどで受診窓口が重なる場合がある。耳鼻咽喉科と消化器内科で可能な内視鏡評価と結果共有の手順を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "小児の腹痛や便通異常で消化器評価を依頼する場合、消化器内科の対象年齢、小児対応の検査枠、院外の小児消化器施設への経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "下腹部症状や鉄欠乏の精査で、婦人科と消化器内科の評価が必要になる場合がある。検査結果の受け渡しと両科の予約経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "長引く咳や嚥下に関連する症状などで呼吸器・消化器の両面を相談する場合がある。胸部と消化管の各評価を依頼する条件、結果を共有する窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "心血管疾患を併せ持つ患者が消化器内視鏡を受ける場合など、検査を計画する施設と循環器の処方情報を共有する窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腎機能低下や透析のある患者の消化器検査を依頼する場合、検査前後の情報と、透析・内視鏡の予約日程を共有する担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖代謝異常と肝疾患などが併存する場合、双方の検査範囲を確認する。内視鏡を予約する際の服薬情報の共有方法も確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "リウマチ・膠原病の通院中に消化器症状や肝機能異常を相談する場合、経過・薬剤情報をどう伝え、精査後の結果をどこへ返すかを確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腹部症状の評価と心理面の支援を並行する場合、消化器内科の検査経過と、両科で取り組む症状・支援内容の共有方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "運動器疾患の通院中に消化器症状を相談する場合、鎮痛薬などの服薬情報の共有と、消化器検査後の継続診療先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "神経疾患に消化管の症状が伴う場合などに、神経症状の経過、専門検査を受けられる施設、結果の共有先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "脳神経外科の術後や継続診療中に消化器検査を受ける場合など、既往・服薬情報を共有する窓口と検査後の連絡方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "消化器疾患の通院中に皮膚症状がある場合や、消化器症状と皮膚所見が同時にみられる場合、検査・治療経過を共有する担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腹部手術後の瘢痕やストーマ周囲の創傷などで相談がある場合、消化器内科・形成外科の対応範囲と、手術元や専門外来への連絡経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "炎症性腸疾患の診療中に眼症状を相談する場合など、消化器内科から眼科の評価を依頼する条件と所見の返送手順を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腹痛、便通異常、検診結果の相談などの初診が接点になる。総合診療の対応範囲、消化器内視鏡の予約枠と精査後の継続受診先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "gi",
+    "from_name": "消化器内科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腹部・側腹部の痛みで消化器・尿路の双方が初診候補になる場合がある。腹部画像・内視鏡等の実施範囲と検査後の受診先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 3,
+    "reverse_score": 4,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "めまい・失神の受診窓口と、睡眠時無呼吸の診療範囲を確認する。聴覚・前庭評価や循環器評価を依頼した際の結果返送先を決める。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 2,
+    "reverse_score": 2,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "学校心臓検診の精査などで連携する場合は、小児の受け入れ年齢と心エコーなどの検査体制、結果の通知先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 4,
+    "reverse_score": 5,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠期・更年期の動悸や血圧の相談で接点がある。産科を扱う施設かどうか、循環器検査を依頼した後の結果共有先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "息切れや睡眠時無呼吸の相談で両科が関わる場合がある。呼吸機能検査と心エコーの実施先、検査後の継続受診窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "心血管疾患を併せ持つ患者が消化器内視鏡を受ける場合など、検査を計画する施設と循環器の処方情報を共有する窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 62,
+    "reverse_score": 86,
+    "asymmetry_gap": 24,
+    "breakdown": {
+      "revenue_erosion_35": 21,
+      "complaint_overlap_25": 18,
+      "modality_disadvantage_25": 11,
+      "contract_friction_15": 12
+    },
+    "mall_judgment": "中程度",
+    "rationale": "高血圧の継続診療や心臓・腎臓の両方に課題のある患者で接点がある。保存期・透析の施設区分と、処方・検査結果の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 72,
+    "reverse_score": 76,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 25,
+      "complaint_overlap_25": 19,
+      "modality_disadvantage_25": 16,
+      "contract_friction_15": 12
+    },
+    "mall_judgment": "大きい",
+    "rationale": "高血圧、糖尿病、脂質異常症の受診層が重なり得る。双方の一般外来の範囲と、心血管評価や糖尿病の専門相談を依頼する条件を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 22,
+    "reverse_score": 44,
+    "asymmetry_gap": 22,
+    "breakdown": {
+      "revenue_erosion_35": 7,
+      "complaint_overlap_25": 7,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "小さい",
+    "rationale": "膠原病の心血管合併症に関する評価や一般内科枠で接点がある。必要な検査、結果の共有、継続診療の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 12,
+    "reverse_score": 18,
+    "asymmetry_gap": 6,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "動悸などの訴えを両科で診る場合がある。心電図などの評価結果と、症状が続く場合の受診窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 1,
+    "reverse_score": 1,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "整形外科手術やリハビリの予定に関連して循環器評価を依頼する場合がある。予約時に必要な情報と評価結果の共有先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 28,
+    "reverse_score": 46,
+    "asymmetry_gap": 18,
+    "breakdown": {
+      "revenue_erosion_35": 9,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 4,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "小さい",
+    "rationale": "失神や脳血管疾患後のフォローで両科が関わることがある。心電図検査の手配、血圧・服薬情報の共有、継続受診先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 25,
+    "reverse_score": 27,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 8,
+      "complaint_overlap_25": 9,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "小さい",
+    "rationale": "脳血管疾患後の高血圧管理や心疾患の相談が接点になる。通院先の役割と画像・循環器検査の結果共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 3,
+    "reverse_score": 10,
+    "asymmetry_gap": 7,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "循環器疾患の治療中の皮疹や下腿の皮膚障害について、皮膚科へ共有する服薬情報と評価後の連絡先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 2,
+    "reverse_score": 3,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "下肢の循環障害と創傷が併存する場合など、血管の評価と形成外科の創傷処置を相談できる施設を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 2,
+    "reverse_score": 1,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "循環器外来から眼底評価を依頼する場合や、眼科所見から全身評価につなぐ場合の予約・結果共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "高血圧の定期診療と動悸・息切れの初期評価について、心エコー・心電図を依頼する窓口と、安定後の処方・経過観察を担う施設を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "cardio",
+    "from_name": "循環器内科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "心血管疾患を持つ患者が血尿や尿路の処置で泌尿器科を受診する場合、抗血栓薬を含む処方情報と手術予定を共有する方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 5,
+    "reverse_score": 8,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "腎疾患の診療中に耳鼻咽喉科の評価を求める場合の紹介経路を確認する。一般内科も担う腎臓内科では、急性上気道症状の受け入れ範囲も確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 3,
+    "reverse_score": 3,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "学校検尿後の精査や小児期からの腎疾患の診療移行について、受け入れ年齢と小児腎臓専門施設への紹介経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 4,
+    "reverse_score": 6,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠中や産後の蛋白尿・腎機能の相談について、産科管理の施設と腎臓内科の受け入れ条件、引き継ぎ時期を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "慢性の腎疾患に呼吸器症状が伴う場合など、腎機能・透析の情報と胸部画像・呼吸機能の評価結果を共有する経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腎機能低下や透析のある患者の消化器検査を依頼する場合、検査前後の情報と、透析・内視鏡の予約日程を共有する担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 86,
+    "reverse_score": 62,
+    "asymmetry_gap": 24,
+    "breakdown": {
+      "revenue_erosion_35": 31,
+      "complaint_overlap_25": 21,
+      "modality_disadvantage_25": 22,
+      "contract_friction_15": 12
+    },
+    "mall_judgment": "特に大きい",
+    "rationale": "高血圧の継続診療や心臓・腎臓の両方に課題のある患者で接点がある。保存期・透析の施設区分と、処方・検査結果の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 88,
+    "reverse_score": 58,
+    "asymmetry_gap": 30,
+    "breakdown": {
+      "revenue_erosion_35": 32,
+      "complaint_overlap_25": 21,
+      "modality_disadvantage_25": 23,
+      "contract_friction_15": 12
+    },
+    "mall_judgment": "特に大きい",
+    "rationale": "糖尿病と慢性腎臓病の継続診療で接点がある。保存期外来か透析中心かを確かめ、検査の共有、定期処方、紹介・逆紹介の窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 44,
+    "reverse_score": 36,
+    "asymmetry_gap": 8,
+    "breakdown": {
+      "revenue_erosion_35": 15,
+      "complaint_overlap_25": 12,
+      "modality_disadvantage_25": 10,
+      "contract_friction_15": 7
+    },
+    "mall_judgment": "中程度",
+    "rationale": "膠原病に伴う腎障害の評価が接点になる。尿・血液検査をどこで行うか、専門施設への紹介と経過共有の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 9,
+    "reverse_score": 9,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "腎機能を参照する処方や透析中の心理面の相談で、検査値の共有先と受診を継続する担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 14,
+    "reverse_score": 10,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 4,
+      "complaint_overlap_25": 5,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "腎機能低下を伴う患者の鎮痛薬や骨疾患の相談で接点がある。腎機能・服薬情報を整形外科側へ共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 30,
+    "reverse_score": 28,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 10,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "小さい",
+    "rationale": "神経疾患の治療中に腎機能を確認する場合や一般内科の併診時に、検査結果の共有方法と双方の定期受診の範囲を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 25,
+    "reverse_score": 18,
+    "asymmetry_gap": 7,
+    "breakdown": {
+      "revenue_erosion_35": 8,
+      "complaint_overlap_25": 9,
+      "modality_disadvantage_25": 4,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "小さい",
+    "rationale": "腎疾患に関連して脳血管の画像評価を依頼する場合など、検査の予約経路と結果説明・経過観察の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 7,
+    "reverse_score": 16,
+    "asymmetry_gap": 9,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "腎疾患に伴う皮膚症状や、皮膚所見をきっかけとした腎機能の相談で接点がある。尿・血液検査と皮膚所見の共有先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 3,
+    "reverse_score": 5,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "透析を受ける患者の足の創傷などを併診する場合、形成外科の処置範囲と、透析施設を含めた経過共有の方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 1,
+    "reverse_score": 1,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "糖尿病・高血圧を伴う腎疾患で眼底評価を依頼する場合、予約から評価結果の返送まで誰が確認するかを決める。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "健診の尿異常・腎機能低下に対する初期評価と保存期外来で接点が生じる。検査結果、専門相談の枠、紹介後に経過を追う担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "nephro",
+    "from_name": "腎臓内科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "血尿や尿路閉塞が疑われる腎機能低下で窓口が重なり得る。尿検査・画像・内視鏡の実施先と、腎実質・尿路それぞれの評価担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 16,
+    "reverse_score": 18,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "甲状腺結節の評価で接点がある。超音波検査、穿刺、内分泌機能のフォロー、手術相談をどこで受けられるかを整理する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 8,
+    "reverse_score": 10,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児から成人にかけての糖尿病・甲状腺疾患の継続診療が接点になる。小児内分泌の診療体制と成人診療へ引き継ぐ時期を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 22,
+    "reverse_score": 37,
+    "asymmetry_gap": 15,
+    "breakdown": {
+      "revenue_erosion_35": 7,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "更年期症状と甲状腺症状の初期評価や、妊娠中の糖代謝管理で接点がある。分娩の取り扱いと専門外来の予約経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖尿病などの通院中に睡眠時無呼吸や喘息を相談する場合、専門検査を依頼する窓口と継続診療を担う施設を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖代謝異常と肝疾患などが併存する場合、双方の検査範囲を確認する。内視鏡を予約する際の服薬情報の共有方法も確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 76,
+    "reverse_score": 72,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 27,
+      "complaint_overlap_25": 19,
+      "modality_disadvantage_25": 18,
+      "contract_friction_15": 12
+    },
+    "mall_judgment": "大きい",
+    "rationale": "高血圧、糖尿病、脂質異常症の受診層が重なり得る。双方の一般外来の範囲と、心血管評価や糖尿病の専門相談を依頼する条件を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 58,
+    "reverse_score": 88,
+    "asymmetry_gap": 30,
+    "breakdown": {
+      "revenue_erosion_35": 19,
+      "complaint_overlap_25": 17,
+      "modality_disadvantage_25": 10,
+      "contract_friction_15": 12
+    },
+    "mall_judgment": "中程度",
+    "rationale": "糖尿病と慢性腎臓病の継続診療で接点がある。保存期外来か透析中心かを確かめ、検査の共有、定期処方、紹介・逆紹介の窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 24,
+    "reverse_score": 46,
+    "asymmetry_gap": 22,
+    "breakdown": {
+      "revenue_erosion_35": 8,
+      "complaint_overlap_25": 8,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "小さい",
+    "rationale": "ステロイド使用中の血糖や骨の健康に関する相談、一般内科の再診が接点になる。各科で扱う範囲と検査・処方の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 10,
+    "reverse_score": 14,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "向精神薬を使用する患者の体重・糖代謝の相談や甲状腺機能の評価で接点がある。定期検査の実施先と結果共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 24,
+    "reverse_score": 16,
+    "asymmetry_gap": 8,
+    "breakdown": {
+      "revenue_erosion_35": 8,
+      "complaint_overlap_25": 8,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "小さい",
+    "rationale": "骨粗鬆症や糖尿病に伴う足の問題で接点がある。骨密度測定や整形外科評価、内分泌疾患の継続診療を担う窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 22,
+    "reverse_score": 38,
+    "asymmetry_gap": 16,
+    "breakdown": {
+      "revenue_erosion_35": 7,
+      "complaint_overlap_25": 8,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "小さい",
+    "rationale": "糖尿病患者のしびれなど、代謝と神経の双方から評価する場合がある。検査先と結果説明、慢性疾患の処方担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 19,
+    "reverse_score": 15,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 6,
+      "complaint_overlap_25": 7,
+      "modality_disadvantage_25": 4,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "下垂体疾患などで内分泌評価と画像・手術相談を連携させる場合がある。検査・専門紹介・経過共有の経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 52,
+    "reverse_score": 16,
+    "asymmetry_gap": 36,
+    "breakdown": {
+      "revenue_erosion_35": 14,
+      "complaint_overlap_25": 11,
+      "modality_disadvantage_25": 13,
+      "contract_friction_15": 14
+    },
+    "mall_judgment": "中程度",
+    "rationale": "糖尿病に伴う皮膚病変や足の診療が接点になる。体重管理などの自由診療の有無も、各施設の実際の診療メニューを見て確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 58,
+    "reverse_score": 22,
+    "asymmetry_gap": 36,
+    "breakdown": {
+      "revenue_erosion_35": 16,
+      "complaint_overlap_25": 12,
+      "modality_disadvantage_25": 15,
+      "contract_friction_15": 15
+    },
+    "mall_judgment": "中程度",
+    "rationale": "糖尿病患者の足の創傷や術後管理について、処置の範囲と紹介経路を確認する。両科で体重管理を扱う場合は対象とフォロー体制も確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "糖尿病網膜症の眼底評価や甲状腺眼症で接点がある。眼科の予約、所見の返送、次回検査の案内を両科の誰が担うかを確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖尿病・甲状腺の定期診療を総合診療が担う範囲は施設ごとに異なる。専門的な評価・療養支援の依頼先と、継続受診の分担を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "endo",
+    "from_name": "内分泌・糖尿病内科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖尿病で通院中の患者が排尿症状や尿路の問題を相談する場合、泌尿器検査の依頼先と血糖・服薬・検査結果の共有方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 7,
+    "reverse_score": 7,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "膠原病に伴う口腔乾燥や耳鼻咽喉症状について、耳鼻咽喉科で可能な検査とリウマチ・膠原病内科への結果共有を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 3,
+    "reverse_score": 3,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児期発症の関節炎や膠原病の診療移行について、小児と成人の専門外来の対象年齢と受診の引き継ぎ方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 7,
+    "reverse_score": 10,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "膠原病を持つ方の妊娠前相談などで接点がある。産科・婦人科の診療範囲と、処方や経過を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "膠原病に伴う肺病変の相談で、胸部画像・呼吸機能検査を受けられる場所と、経過を両科で共有する方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "リウマチ・膠原病の通院中に消化器症状や肝機能異常を相談する場合、経過・薬剤情報をどう伝え、精査後の結果をどこへ返すかを確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 44,
+    "reverse_score": 22,
+    "asymmetry_gap": 22,
+    "breakdown": {
+      "revenue_erosion_35": 15,
+      "complaint_overlap_25": 12,
+      "modality_disadvantage_25": 10,
+      "contract_friction_15": 7
+    },
+    "mall_judgment": "中程度",
+    "rationale": "膠原病の心血管合併症に関する評価や一般内科枠で接点がある。必要な検査、結果の共有、継続診療の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 36,
+    "reverse_score": 44,
+    "asymmetry_gap": 8,
+    "breakdown": {
+      "revenue_erosion_35": 12,
+      "complaint_overlap_25": 11,
+      "modality_disadvantage_25": 6,
+      "contract_friction_15": 7
+    },
+    "mall_judgment": "中程度",
+    "rationale": "膠原病に伴う腎障害の評価が接点になる。尿・血液検査をどこで行うか、専門施設への紹介と経過共有の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 46,
+    "reverse_score": 24,
+    "asymmetry_gap": 22,
+    "breakdown": {
+      "revenue_erosion_35": 16,
+      "complaint_overlap_25": 13,
+      "modality_disadvantage_25": 10,
+      "contract_friction_15": 7
+    },
+    "mall_judgment": "中程度",
+    "rationale": "ステロイド使用中の血糖や骨の健康に関する相談、一般内科の再診が接点になる。各科で扱う範囲と検査・処方の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 10,
+    "reverse_score": 11,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 5,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "小さい",
+    "rationale": "慢性の痛みや治療中の気分・睡眠の相談に両科が関わる場合、身体面の評価と心理面の支援をどう共有するか確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 89,
+    "reverse_score": 48,
+    "asymmetry_gap": 41,
+    "breakdown": {
+      "revenue_erosion_35": 30,
+      "complaint_overlap_25": 22,
+      "modality_disadvantage_25": 24,
+      "contract_friction_15": 13
+    },
+    "mall_judgment": "特に大きい",
+    "rationale": "関節痛の初診で窓口が重なり得る。整形外科のリウマチ外来の有無を確かめ、薬物療法、画像評価、手術・リハビリの相談先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 26,
+    "reverse_score": 28,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 9,
+      "complaint_overlap_25": 9,
+      "modality_disadvantage_25": 4,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "小さい",
+    "rationale": "血管炎や膠原病に伴う末梢神経症状などで接点がある。神経学的評価の依頼手順と両科の検査結果を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 18,
+    "reverse_score": 15,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 6,
+      "complaint_overlap_25": 7,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "関節リウマチの頸椎病変などで画像や手術について相談する場合、脊椎を扱う施設と紹介後のフォロー窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 18,
+    "reverse_score": 28,
+    "asymmetry_gap": 10,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 8,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "乾癬性関節炎や皮膚症状を伴う膠原病で併診する場合がある。関節・皮膚の評価と長期処方の担当、経過共有の時期を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 7,
+    "reverse_score": 10,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "膠原病を伴う皮膚潰瘍などで創傷処置を相談する場合、形成外科の対応範囲と基礎疾患の治療経過を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "膠原病に伴う眼症状や治療薬に関連する眼科評価が接点になる。検査の予約、所見の返送、経過を確認する担当を決める。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "関節痛や長引く全身症状の初診が両科に入る場合がある。炎症性疾患を相談する外来枠と、併診中の検査・処方情報の共有先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "rheum",
+    "from_name": "リウマチ・膠原病内科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "膠原病などの経過観察で尿異常が見つかった場合、すでに行った検査と経過を共有し、腎臓内科や泌尿器科を含む精査の受け入れ先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 4,
+    "reverse_score": 4,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "耳鳴や長引くめまいに睡眠・心理面の支援も必要な場合、耳科検査の所見を共有し、両科がどの症状をフォローするか相談する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 14,
+    "reverse_score": 18,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 4,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "思春期の発達・心理面の相談で窓口が重なり得る。児童精神科の対応範囲、予約待ちの期間、待機中の相談先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 20,
+    "reverse_score": 46,
+    "asymmetry_gap": 26,
+    "breakdown": {
+      "revenue_erosion_35": 6,
+      "complaint_overlap_25": 9,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "周産期のメンタルヘルスや月経周期に関連する気分症状で両科に相談が入る場合がある。受け入れ対象と、経過を共有する連絡先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "息苦しさや睡眠の問題に心理面の相談も伴う場合、呼吸器の評価結果と継続して支援する内容を共有する方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腹部症状の評価と心理面の支援を並行する場合、消化器内科の検査経過と、両科で取り組む症状・支援内容の共有方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 18,
+    "reverse_score": 12,
+    "asymmetry_gap": 6,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 8,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "動悸などの訴えを両科で診る場合がある。心電図などの評価結果と、症状が続く場合の受診窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 9,
+    "reverse_score": 9,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "腎機能を参照する処方や透析中の心理面の相談で、検査値の共有先と受診を継続する担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 14,
+    "reverse_score": 10,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 4,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "向精神薬を使用する患者の体重・糖代謝の相談や甲状腺機能の評価で接点がある。定期検査の実施先と結果共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 11,
+    "reverse_score": 10,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 4,
+      "complaint_overlap_25": 5,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "小さい",
+    "rationale": "慢性の痛みや治療中の気分・睡眠の相談に両科が関わる場合、身体面の評価と心理面の支援をどう共有するか確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 5,
+    "reverse_score": 5,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "長引く運動器の痛みなどで心理面の支援も希望される場合に、整形外科での評価と継続支援の内容を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 44,
+    "reverse_score": 58,
+    "asymmetry_gap": 14,
+    "breakdown": {
+      "revenue_erosion_35": 14,
+      "complaint_overlap_25": 16,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 9
+    },
+    "mall_judgment": "中程度",
+    "rationale": "もの忘れや認知機能の変化について両科に相談が入ることがある。初期評価、認知機能検査、精神症状のフォローの各窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 34,
+    "reverse_score": 26,
+    "asymmetry_gap": 8,
+    "breakdown": {
+      "revenue_erosion_35": 10,
+      "complaint_overlap_25": 11,
+      "modality_disadvantage_25": 8,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "小さい",
+    "rationale": "もの忘れ外来などで対象が重なる場合には、画像検査を依頼できる範囲と、検査後の認知機能・精神症状のフォロー先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 7,
+    "reverse_score": 9,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "かゆみや皮膚症状に心理的負担が伴う場合など、両科で支援を希望する患者の紹介・経過共有の方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 4,
+    "reverse_score": 7,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "瘢痕や外見の変化による困りごとで心理面の支援も希望される場合に、各施設の対応範囲と相談経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "精神科の処方に際して既往の眼疾患や眼科所見について照会する場合に、情報共有の窓口と返答方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "不眠や気分の不調に身体症状を伴う場合など、総合診療と精神科・心療内科の双方が窓口になり得る。相談対象と初診待機中の支援先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "psy",
+    "from_name": "精神科・心療内科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "向精神薬の処方を受けている患者から排尿に関する相談があった場合、服薬歴・症状経過を共有して泌尿器の評価を受けられる窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 6,
+    "reverse_score": 6,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "転倒後に耳症状と運動器の症状をともに訴える場合など、両科が関わる事例を想定し、検査結果の共有先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 3,
+    "reverse_score": 3,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児の外傷や運動器検診後の相談で紹介が生じ得る。小児整形に対応できる年齢、診療時間、院外の紹介先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 14,
+    "reverse_score": 36,
+    "asymmetry_gap": 22,
+    "breakdown": {
+      "revenue_erosion_35": 4,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "閉経後の骨の健康に関する相談を両科が受ける場合がある。骨密度測定の体制、結果説明、治療経過の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "整形外科で手術やリハビリを予定する患者の呼吸器評価を相談する場合、必要な診療情報と結果返送の窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "運動器疾患の通院中に消化器症状を相談する場合、鎮痛薬などの服薬情報の共有と、消化器検査後の継続診療先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 1,
+    "reverse_score": 1,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "整形外科手術やリハビリの予定に関連して循環器評価を依頼する場合がある。予約時に必要な情報と評価結果の共有先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 10,
+    "reverse_score": 14,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "腎機能低下を伴う患者の鎮痛薬や骨疾患の相談で接点がある。腎機能・服薬情報を整形外科側へ共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 16,
+    "reverse_score": 24,
+    "asymmetry_gap": 8,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "骨粗鬆症や糖尿病に伴う足の問題で接点がある。骨密度測定や整形外科評価、内分泌疾患の継続診療を担う窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 48,
+    "reverse_score": 89,
+    "asymmetry_gap": 41,
+    "breakdown": {
+      "revenue_erosion_35": 16,
+      "complaint_overlap_25": 14,
+      "modality_disadvantage_25": 6,
+      "contract_friction_15": 12
+    },
+    "mall_judgment": "中程度",
+    "rationale": "関節痛の初診で窓口が重なり得る。整形外科のリウマチ外来の有無を確かめ、薬物療法、画像評価、手術・リハビリの相談先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 5,
+    "reverse_score": 5,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "長引く運動器の痛みなどで心理面の支援も希望される場合に、整形外科での評価と継続支援の内容を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 22,
+    "reverse_score": 52,
+    "asymmetry_gap": 30,
+    "breakdown": {
+      "revenue_erosion_35": 7,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "小さい",
+    "rationale": "しびれや歩行障害は両科の初診窓口になり得る。脊椎・末梢神経の評価、電気生理検査や画像検査の実施先と結果共有を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 62,
+    "reverse_score": 56,
+    "asymmetry_gap": 6,
+    "breakdown": {
+      "revenue_erosion_35": 21,
+      "complaint_overlap_25": 18,
+      "modality_disadvantage_25": 15,
+      "contract_friction_15": 8
+    },
+    "mall_judgment": "中程度",
+    "rationale": "脊椎疾患や四肢のしびれで受診層が重なり得る。脊椎外来、画像検査、手術相談、リハビリの実施範囲を施設ごとに確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 16,
+    "reverse_score": 26,
+    "asymmetry_gap": 10,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "爪・足部の病変や外用薬による皮膚症状などで接点がある。装具や運動器の評価、皮膚の処置を依頼できる条件を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 32,
+    "reverse_score": 64,
+    "asymmetry_gap": 32,
+    "breakdown": {
+      "revenue_erosion_35": 10,
+      "complaint_overlap_25": 12,
+      "modality_disadvantage_25": 6,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "小さい",
+    "rationale": "手の外傷・手外科や軟部腫瘍について双方が対応する場合がある。担当する部位、手術の範囲、術後のリハビリ・創管理の窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "両科の受診者に高齢者が含まれる場合でも、院内紹介の頻度は別に確認する。歩行や見え方に不安がある方の移動経路も点検する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腰痛や関節痛を最初に診る範囲と、画像評価・処置・リハビリを依頼できる条件を確認する。併存する慢性疾患の診療先も整理する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "ortho",
+    "from_name": "整形外科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腰背部の痛みで初診窓口が重なる場合がある。運動器・尿路の評価が可能な範囲、外来で対応できない場合の院外連絡先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 18,
+    "reverse_score": 20,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 8,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "めまい・顔面神経症状が双方の初診窓口になり得る。聴覚・前庭検査と神経学的評価の依頼手順を整理する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 7,
+    "reverse_score": 7,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児期発症のてんかんや頭痛の成人移行時に接点がある。診療可能な年齢と、引き継ぎ時に必要な経過記録を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 7,
+    "reverse_score": 9,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "月経に関連する頭痛や神経疾患を伴う妊娠の相談について、両科の診療情報と処方内容を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "神経筋疾患などで呼吸機能評価を相談する場合、検査設備のある施設と、検査後の呼吸・神経症状の経過を共有する手順を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "神経疾患に消化管の症状が伴う場合などに、神経症状の経過、専門検査を受けられる施設、結果の共有先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 46,
+    "reverse_score": 28,
+    "asymmetry_gap": 18,
+    "breakdown": {
+      "revenue_erosion_35": 16,
+      "complaint_overlap_25": 14,
+      "modality_disadvantage_25": 10,
+      "contract_friction_15": 6
+    },
+    "mall_judgment": "中程度",
+    "rationale": "失神や脳血管疾患後のフォローで両科が関わることがある。心電図検査の手配、血圧・服薬情報の共有、継続受診先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 28,
+    "reverse_score": 30,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 9,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 4,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "小さい",
+    "rationale": "神経疾患の治療中に腎機能を確認する場合や一般内科の併診時に、検査結果の共有方法と双方の定期受診の範囲を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 38,
+    "reverse_score": 22,
+    "asymmetry_gap": 16,
+    "breakdown": {
+      "revenue_erosion_35": 13,
+      "complaint_overlap_25": 11,
+      "modality_disadvantage_25": 8,
+      "contract_friction_15": 6
+    },
+    "mall_judgment": "中程度",
+    "rationale": "糖尿病患者のしびれなど、代謝と神経の双方から評価する場合がある。検査先と結果説明、慢性疾患の処方担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 28,
+    "reverse_score": 26,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 10,
+      "complaint_overlap_25": 9,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "小さい",
+    "rationale": "血管炎や膠原病に伴う末梢神経症状などで接点がある。神経学的評価の依頼手順と両科の検査結果を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 58,
+    "reverse_score": 44,
+    "asymmetry_gap": 14,
+    "breakdown": {
+      "revenue_erosion_35": 19,
+      "complaint_overlap_25": 18,
+      "modality_disadvantage_25": 12,
+      "contract_friction_15": 9
+    },
+    "mall_judgment": "中程度",
+    "rationale": "もの忘れや認知機能の変化について両科に相談が入ることがある。初期評価、認知機能検査、精神症状のフォローの各窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 52,
+    "reverse_score": 22,
+    "asymmetry_gap": 30,
+    "breakdown": {
+      "revenue_erosion_35": 16,
+      "complaint_overlap_25": 17,
+      "modality_disadvantage_25": 14,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "中程度",
+    "rationale": "しびれや歩行障害は両科の初診窓口になり得る。脊椎・末梢神経の評価、電気生理検査や画像検査の実施先と結果共有を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 96,
+    "reverse_score": 72,
+    "asymmetry_gap": 24,
+    "breakdown": {
+      "revenue_erosion_35": 33,
+      "complaint_overlap_25": 24,
+      "modality_disadvantage_25": 25,
+      "contract_friction_15": 14
+    },
+    "mall_judgment": "特に大きい",
+    "rationale": "頭痛・もの忘れ・しびれの初診で窓口が重なり得る。MRIの実施先、専門外来の対象、検査後に継続フォローする施設を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 3,
+    "reverse_score": 5,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "皮膚所見と神経症状が併存する場合や、帯状疱疹後の神経症状の相談について、初期評価と継続診療の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 2,
+    "reverse_score": 3,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "顔面神経麻痺の後遺症などで形成外科の評価を依頼する場合、対応する専門外来と紹介時に共有する経過記録を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 2,
+    "reverse_score": 2,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "複視・眼瞼下垂などに眼科と神経学的評価の両方が必要な場合がある。各科の専門検査と、院外も含む紹介窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "頭痛、もの忘れ、しびれなどの初期評価を両科がどこまで担うか、神経学的精査後の結果説明と継続診療を誰が行うかを確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "neurology",
+    "from_name": "脳神経内科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "神経疾患に伴う排尿障害を併診する場合、泌尿器科の検査・継続管理と、神経症状の経過を共有する担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 18,
+    "reverse_score": 24,
+    "asymmetry_gap": 6,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 8,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "めまい・顔面痛など双方が扱う訴えについて、画像検査を受けられる場所と、検査後の結果説明・継続診療の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 3,
+    "reverse_score": 4,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "小児の頭部外傷などで相談できる施設は年齢や緊急度で異なる。地域の小児救急も含め、受け入れ可能な窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 3,
+    "reverse_score": 6,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠中や産後に脳神経外科評価が必要になった場合を想定し、画像検査や院外の急性期対応を相談できる先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "脳神経外科の術前・術後に呼吸器評価を依頼する場合や睡眠呼吸障害を相談する場合、各施設の対応範囲と検査・紹介枠を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "脳神経外科の術後や継続診療中に消化器検査を受ける場合など、既往・服薬情報を共有する窓口と検査後の連絡方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 27,
+    "reverse_score": 25,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 9,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "小さい",
+    "rationale": "脳血管疾患後の高血圧管理や心疾患の相談が接点になる。通院先の役割と画像・循環器検査の結果共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 18,
+    "reverse_score": 25,
+    "asymmetry_gap": 7,
+    "breakdown": {
+      "revenue_erosion_35": 6,
+      "complaint_overlap_25": 7,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "小さい",
+    "rationale": "腎疾患に関連して脳血管の画像評価を依頼する場合など、検査の予約経路と結果説明・経過観察の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 15,
+    "reverse_score": 19,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "下垂体疾患などで内分泌評価と画像・手術相談を連携させる場合がある。検査・専門紹介・経過共有の経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 15,
+    "reverse_score": 18,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "関節リウマチの頸椎病変などで画像や手術について相談する場合、脊椎を扱う施設と紹介後のフォロー窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 26,
+    "reverse_score": 34,
+    "asymmetry_gap": 8,
+    "breakdown": {
+      "revenue_erosion_35": 8,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "小さい",
+    "rationale": "もの忘れ外来などで対象が重なる場合には、画像検査を依頼できる範囲と、検査後の認知機能・精神症状のフォロー先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 56,
+    "reverse_score": 62,
+    "asymmetry_gap": 6,
+    "breakdown": {
+      "revenue_erosion_35": 19,
+      "complaint_overlap_25": 18,
+      "modality_disadvantage_25": 12,
+      "contract_friction_15": 7
+    },
+    "mall_judgment": "中程度",
+    "rationale": "脊椎疾患や四肢のしびれで受診層が重なり得る。脊椎外来、画像検査、手術相談、リハビリの実施範囲を施設ごとに確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 72,
+    "reverse_score": 96,
+    "asymmetry_gap": 24,
+    "breakdown": {
+      "revenue_erosion_35": 24,
+      "complaint_overlap_25": 22,
+      "modality_disadvantage_25": 12,
+      "contract_friction_15": 14
+    },
+    "mall_judgment": "大きい",
+    "rationale": "頭痛・もの忘れ・しびれの初診で窓口が重なり得る。MRIの実施先、専門外来の対象、検査後に継続フォローする施設を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 3,
+    "reverse_score": 5,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "顔面の痛みに皮疹を伴う場合など、皮膚所見と神経症状の経過を両科で共有する方法と相談先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 6,
+    "reverse_score": 8,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "頭部・顔面外傷で両科が関わる場合がある。外傷を受け入れる範囲、画像評価、創傷処置、院外救急施設への経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 2,
+    "reverse_score": 2,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "視野異常などで脳神経外科の画像評価を依頼する場合に、眼科検査の結果を共有する方法と検査後の受診先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "頭痛・頭部打撲の相談で、総合診療、画像検査が可能な脳神経外科、院外救急施設の受け入れ範囲を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "neuro",
+    "from_name": "脳神経外科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "脊髄・脊椎疾患に排尿障害が併存する場合に、脳神経外科の対象部位、泌尿器評価の受け入れ、術後の経過共有先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 42,
+    "reverse_score": 30,
+    "asymmetry_gap": 12,
+    "breakdown": {
+      "revenue_erosion_35": 15,
+      "complaint_overlap_25": 14,
+      "modality_disadvantage_25": 8,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "中程度",
+    "rationale": "耳介・外耳道周囲の湿疹やアレルギー症状に接点がある。診療対象と、局所処置や皮膚病変の評価を依頼できる条件を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 68,
+    "reverse_score": 22,
+    "asymmetry_gap": 46,
+    "breakdown": {
+      "revenue_erosion_35": 24,
+      "complaint_overlap_25": 21,
+      "modality_disadvantage_25": 16,
+      "contract_friction_15": 7
+    },
+    "mall_judgment": "大きい",
+    "rationale": "小児の湿疹・アトピー性皮膚炎は両科が扱うことがある。普段のスキンケア指導、専門評価の予約、治療経過の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 34,
+    "reverse_score": 38,
+    "asymmetry_gap": 4,
+    "breakdown": {
+      "revenue_erosion_35": 11,
+      "complaint_overlap_25": 11,
+      "modality_disadvantage_25": 7,
+      "contract_friction_15": 5
+    },
+    "mall_judgment": "小さい",
+    "rationale": "外陰部の皮膚症状や自由診療の一部で窓口が重なり得る。実際の診療メニューと、婦人科または皮膚科で評価する範囲を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "喘息などと皮膚症状が併存する場合、呼吸器内科が扱うアレルギー診療の範囲と、皮膚科での治療歴を共有する方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "消化器疾患の通院中に皮膚症状がある場合や、消化器症状と皮膚所見が同時にみられる場合、検査・治療経過を共有する担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 10,
+    "reverse_score": 3,
+    "asymmetry_gap": 7,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "小さい",
+    "rationale": "循環器疾患の治療中の皮疹や下腿の皮膚障害について、皮膚科へ共有する服薬情報と評価後の連絡先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 16,
+    "reverse_score": 7,
+    "asymmetry_gap": 9,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "腎疾患に伴う皮膚症状や、皮膚所見をきっかけとした腎機能の相談で接点がある。尿・血液検査と皮膚所見の共有先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 16,
+    "reverse_score": 52,
+    "asymmetry_gap": 36,
+    "breakdown": {
+      "revenue_erosion_35": 5,
+      "complaint_overlap_25": 5,
+      "modality_disadvantage_25": 3,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "小さい",
+    "rationale": "糖尿病に伴う皮膚病変や足の診療が接点になる。体重管理などの自由診療の有無も、各施設の実際の診療メニューを見て確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 28,
+    "reverse_score": 18,
+    "asymmetry_gap": 10,
+    "breakdown": {
+      "revenue_erosion_35": 8,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 7,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "小さい",
+    "rationale": "乾癬性関節炎や皮膚症状を伴う膠原病で併診する場合がある。関節・皮膚の評価と長期処方の担当、経過共有の時期を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 9,
+    "reverse_score": 7,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "かゆみや皮膚症状に心理的負担が伴う場合など、両科で支援を希望する患者の紹介・経過共有の方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 26,
+    "reverse_score": 16,
+    "asymmetry_gap": 10,
+    "breakdown": {
+      "revenue_erosion_35": 8,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "小さい",
+    "rationale": "爪・足部の病変や外用薬による皮膚症状などで接点がある。装具や運動器の評価、皮膚の処置を依頼できる条件を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 5,
+    "reverse_score": 3,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "皮膚所見と神経症状が併存する場合や、帯状疱疹後の神経症状の相談について、初期評価と継続診療の担当を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 5,
+    "reverse_score": 3,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "顔面の痛みに皮疹を伴う場合など、皮膚所見と神経症状の経過を両科で共有する方法と相談先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 88,
+    "reverse_score": 74,
+    "asymmetry_gap": 14,
+    "breakdown": {
+      "revenue_erosion_35": 31,
+      "complaint_overlap_25": 23,
+      "modality_disadvantage_25": 20,
+      "contract_friction_15": 14
+    },
+    "mall_judgment": "特に大きい",
+    "rationale": "皮膚腫瘍や瘢痕、自由診療の一部で診療内容が重なり得る。手術の対象部位、病理結果の説明、術後の創管理を担う施設を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 12,
+    "reverse_score": 28,
+    "asymmetry_gap": 16,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 5,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "眼瞼周囲の皮膚炎や点眼薬に関連する皮膚症状などで接点がある。皮膚と眼の評価を依頼する窓口と処方情報の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "皮疹や湿疹の初診と慢性疾患の通院中の皮膚相談について、総合診療での対応範囲、皮膚検査・処置への予約経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "derm",
+    "from_name": "皮膚科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "外性器周囲の皮膚・粘膜症状や性感染症の相談で窓口が重なり得る。各科が扱う部位・検査・プライバシーに配慮した紹介経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 12,
+    "reverse_score": 14,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 5,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "耳介・顔面の小手術、術後変形や瘢痕の相談が接点になる。各施設の対応部位と手術後の診察先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 10,
+    "reverse_score": 5,
+    "asymmetry_gap": 5,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "小児の顔面外傷や瘢痕・先天異常の相談について、対応できる年齢と処置、その後のフォロー先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 24,
+    "reverse_score": 42,
+    "asymmetry_gap": 18,
+    "breakdown": {
+      "revenue_erosion_35": 8,
+      "complaint_overlap_25": 8,
+      "modality_disadvantage_25": 4,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "小さい",
+    "rationale": "婦人科術後の瘢痕や外陰部の形成相談など、提供内容によって接点が変わる。各施設の手術範囲と術後の相談先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "形成外科の手術に関連して呼吸器疾患の評価を依頼する場合、手術の内容・日程と、利用できる検査・フォローの範囲を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腹部手術後の瘢痕やストーマ周囲の創傷などで相談がある場合、消化器内科・形成外科の対応範囲と、手術元や専門外来への連絡経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 3,
+    "reverse_score": 2,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "下肢の循環障害と創傷が併存する場合など、血管の評価と形成外科の創傷処置を相談できる施設を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 5,
+    "reverse_score": 3,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "透析を受ける患者の足の創傷などを併診する場合、形成外科の処置範囲と、透析施設を含めた経過共有の方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 22,
+    "reverse_score": 58,
+    "asymmetry_gap": 36,
+    "breakdown": {
+      "revenue_erosion_35": 7,
+      "complaint_overlap_25": 6,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "小さい",
+    "rationale": "糖尿病患者の足の創傷や術後管理について、処置の範囲と紹介経路を確認する。両科で体重管理を扱う場合は対象とフォロー体制も確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 10,
+    "reverse_score": 7,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 3,
+      "complaint_overlap_25": 4,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "小さい",
+    "rationale": "膠原病を伴う皮膚潰瘍などで創傷処置を相談する場合、形成外科の対応範囲と基礎疾患の治療経過を共有する方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 7,
+    "reverse_score": 4,
+    "asymmetry_gap": 3,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 1,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "瘢痕や外見の変化による困りごとで心理面の支援も希望される場合に、各施設の対応範囲と相談経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 64,
+    "reverse_score": 32,
+    "asymmetry_gap": 32,
+    "breakdown": {
+      "revenue_erosion_35": 22,
+      "complaint_overlap_25": 19,
+      "modality_disadvantage_25": 16,
+      "contract_friction_15": 7
+    },
+    "mall_judgment": "中程度",
+    "rationale": "手の外傷・手外科や軟部腫瘍について双方が対応する場合がある。担当する部位、手術の範囲、術後のリハビリ・創管理の窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 3,
+    "reverse_score": 2,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 1,
+      "complaint_overlap_25": 2,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "顔面神経麻痺の後遺症などで形成外科の評価を依頼する場合、対応する専門外来と紹介時に共有する経過記録を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 8,
+    "reverse_score": 6,
+    "asymmetry_gap": 2,
+    "breakdown": {
+      "revenue_erosion_35": 2,
+      "complaint_overlap_25": 3,
+      "modality_disadvantage_25": 2,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "頭部・顔面外傷で両科が関わる場合がある。外傷を受け入れる範囲、画像評価、創傷処置、院外救急施設への経路を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 74,
+    "reverse_score": 88,
+    "asymmetry_gap": 14,
+    "breakdown": {
+      "revenue_erosion_35": 25,
+      "complaint_overlap_25": 22,
+      "modality_disadvantage_25": 14,
+      "contract_friction_15": 13
+    },
+    "mall_judgment": "大きい",
+    "rationale": "皮膚腫瘍や瘢痕、自由診療の一部で診療内容が重なり得る。手術の対象部位、病理結果の説明、術後の創管理を担う施設を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": 52,
+    "reverse_score": 62,
+    "asymmetry_gap": 10,
+    "breakdown": {
+      "revenue_erosion_35": 19,
+      "complaint_overlap_25": 15,
+      "modality_disadvantage_25": 11,
+      "contract_friction_15": 7
+    },
+    "mall_judgment": "中程度",
+    "rationale": "眼瞼下垂などの眼瞼手術を両科が扱う場合がある。実際の手術メニュー、術前の眼科評価と術後の継続診療先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "外傷後の創部や皮下腫瘍の相談を総合診療で受けた場合に、形成外科で対応する部位・処置と術後のフォロー先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "plas",
+    "from_name": "形成外科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "外陰部の術後や再建に関連する相談がある場合、尿路の機能評価と創管理・再建を引き受ける施設、院外の専門紹介先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": 44,
+    "reverse_score": 4,
+    "asymmetry_gap": 40,
+    "breakdown": {
+      "revenue_erosion_35": 16,
+      "complaint_overlap_25": 15,
+      "modality_disadvantage_25": 9,
+      "contract_friction_15": 4
+    },
+    "mall_judgment": "中程度",
+    "rationale": "花粉症の時期は鼻と眼の症状が一度に相談されることがある。鼻炎診療で対応する範囲、眼症状の紹介経路、季節ごとの予約余力を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": 24,
+    "reverse_score": 3,
+    "asymmetry_gap": 21,
+    "breakdown": {
+      "revenue_erosion_35": 8,
+      "complaint_overlap_25": 9,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 2
+    },
+    "mall_judgment": "小さい",
+    "rationale": "乳幼児健診後の視力・眼位の精査や眼症状の相談について、小児眼科検査の予約枠と健診側への報告方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "妊娠中に眼症状で受診する場合などに、産科の経過と眼科の所見を共有する窓口を確認する。分娩を扱うかどうかで想定場面は変わる。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "呼吸器疾患と眼所見を併せて評価する場合や眼症状の相談がある場合に、画像・眼科検査の結果をどこへ返すかを確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "炎症性腸疾患の診療中に眼症状を相談する場合など、消化器内科から眼科の評価を依頼する条件と所見の返送手順を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": 1,
+    "reverse_score": 2,
+    "asymmetry_gap": 1,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "循環器外来から眼底評価を依頼する場合や、眼科所見から全身評価につなぐ場合の予約・結果共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": 1,
+    "reverse_score": 1,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "糖尿病・高血圧を伴う腎疾患で眼底評価を依頼する場合、予約から評価結果の返送まで誰が確認するかを決める。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "糖尿病網膜症の眼底評価や甲状腺眼症で接点がある。眼科の予約、所見の返送、次回検査の案内を両科の誰が担うかを確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "膠原病に伴う眼症状や治療薬に関連する眼科評価が接点になる。検査の予約、所見の返送、経過を確認する担当を決める。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "精神科の処方に際して既往の眼疾患や眼科所見について照会する場合に、情報共有の窓口と返答方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": 0,
+    "reverse_score": 0,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 0,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 0
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "両科の受診者に高齢者が含まれる場合でも、院内紹介の頻度は別に確認する。歩行や見え方に不安がある方の移動経路も点検する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": 2,
+    "reverse_score": 2,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "複視・眼瞼下垂などに眼科と神経学的評価の両方が必要な場合がある。各科の専門検査と、院外も含む紹介窓口を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": 2,
+    "reverse_score": 2,
+    "asymmetry_gap": 0,
+    "breakdown": {
+      "revenue_erosion_35": 0,
+      "complaint_overlap_25": 1,
+      "modality_disadvantage_25": 0,
+      "contract_friction_15": 1
+    },
+    "mall_judgment": "ごく小さい",
+    "rationale": "視野異常などで脳神経外科の画像評価を依頼する場合に、眼科検査の結果を共有する方法と検査後の受診先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": 28,
+    "reverse_score": 12,
+    "asymmetry_gap": 16,
+    "breakdown": {
+      "revenue_erosion_35": 10,
+      "complaint_overlap_25": 10,
+      "modality_disadvantage_25": 5,
+      "contract_friction_15": 3
+    },
+    "mall_judgment": "小さい",
+    "rationale": "眼瞼周囲の皮膚炎や点眼薬に関連する皮膚症状などで接点がある。皮膚と眼の評価を依頼する窓口と処方情報の共有方法を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": 62,
+    "reverse_score": 52,
+    "asymmetry_gap": 10,
+    "breakdown": {
+      "revenue_erosion_35": 22,
+      "complaint_overlap_25": 16,
+      "modality_disadvantage_25": 16,
+      "contract_friction_15": 8
+    },
+    "mall_judgment": "中程度",
+    "rationale": "眼瞼下垂などの眼瞼手術を両科が扱う場合がある。実際の手術メニュー、術前の眼科評価と術後の継続診療先を確認する。",
+    "status": "assessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖尿病などの定期診療から眼底評価を依頼する場合、眼科の予約・結果返送・次回検査時期の案内に誰が関わるかを確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "oph",
+    "from_name": "眼科",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "排尿症状の治療薬について眼科手術前に情報共有が必要となる場合など、処方歴を照会する窓口と回答方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "鼻症状、風邪、めまいは総合内科・総合診療と耳鼻咽喉科の双方に相談され得る。総合診療で初期評価を行う範囲と、耳処置・聴力検査・前庭評価を依頼できる時間帯を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "小児も受け入れる総合診療では発熱や家族単位の受診で接点が生じる。対象年齢、小児の急患枠、乳幼児健診・予防接種の分担を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "月経や更年期に関連する訴え、妊娠中・産後の一般内科相談について、両科の外来対象と検査後の継続受診先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "急性の咳・発熱と慢性呼吸器疾患の定期診療で両科の受け入れが重なる場合がある。診療時間、呼吸機能検査の依頼先と結果返送を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腹痛、便通異常、検診結果の相談などの初診が接点になる。総合診療の対応範囲、消化器内視鏡の予約枠と精査後の継続受診先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "高血圧の定期診療と動悸・息切れの初期評価について、心エコー・心電図を依頼する窓口と、安定後の処方・経過観察を担う施設を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "健診の尿異常・腎機能低下に対する初期評価と保存期外来で接点が生じる。検査結果、専門相談の枠、紹介後に経過を追う担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖尿病・甲状腺の定期診療を総合診療が担う範囲は施設ごとに異なる。専門的な評価・療養支援の依頼先と、継続受診の分担を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "関節痛や長引く全身症状の初診が両科に入る場合がある。炎症性疾患を相談する外来枠と、併診中の検査・処方情報の共有先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "不眠や気分の不調に身体症状を伴う場合など、総合診療と精神科・心療内科の双方が窓口になり得る。相談対象と初診待機中の支援先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腰痛や関節痛を最初に診る範囲と、画像評価・処置・リハビリを依頼できる条件を確認する。併存する慢性疾患の診療先も整理する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "頭痛、もの忘れ、しびれなどの初期評価を両科がどこまで担うか、神経学的精査後の結果説明と継続診療を誰が行うかを確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "頭痛・頭部打撲の相談で、総合診療、画像検査が可能な脳神経外科、院外救急施設の受け入れ範囲を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "皮疹や湿疹の初診と慢性疾患の通院中の皮膚相談について、総合診療での対応範囲、皮膚検査・処置への予約経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "外傷後の創部や皮下腫瘍の相談を総合診療で受けた場合に、形成外科で対応する部位・処置と術後のフォロー先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖尿病などの定期診療から眼底評価を依頼する場合、眼科の予約・結果返送・次回検査時期の案内に誰が関わるかを確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "general",
+    "from_name": "総合内科・総合診療",
+    "to_id": "uro",
+    "to_name": "泌尿器科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "排尿症状や健診での血尿の初診をどの範囲で受けるか、泌尿器の専門検査への予約経路、検査後のフォロー先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "ent",
+    "to_name": "耳鼻咽喉科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "主な診療対象は耳鼻咽喉領域と尿路で異なる。小児・高齢者など共通する通院層について、予約や移動の便益と実際の紹介需要を別々に確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "ped",
+    "to_name": "小児科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "小児の排尿や尿路に関する相談を扱う場合、泌尿器科の小児受け入れ年齢と専門検査が必要な際の紹介先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "obgyn",
+    "to_name": "産婦人科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "排尿症状や骨盤臓器脱などの相談で両科の対象が重なり得る。女性泌尿器・骨盤底の専門外来の有無と、処置や術後診療の担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "resp",
+    "to_name": "呼吸器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "泌尿器の手術を予定する患者が慢性呼吸器疾患を併せ持つ場合など、周術期に必要な呼吸器評価を依頼できる施設と連絡方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "gi",
+    "to_name": "消化器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腹部・側腹部の痛みで消化器・尿路の双方が初診候補になる場合がある。腹部画像・内視鏡等の実施範囲と検査後の受診先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "cardio",
+    "to_name": "循環器内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "心血管疾患を持つ患者が血尿や尿路の処置で泌尿器科を受診する場合、抗血栓薬を含む処方情報と手術予定を共有する方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "nephro",
+    "to_name": "腎臓内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "血尿や尿路閉塞が疑われる腎機能低下で窓口が重なり得る。尿検査・画像・内視鏡の実施先と、腎実質・尿路それぞれの評価担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "endo",
+    "to_name": "内分泌・糖尿病内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "糖尿病で通院中の患者が排尿症状や尿路の問題を相談する場合、泌尿器検査の依頼先と血糖・服薬・検査結果の共有方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "rheum",
+    "to_name": "リウマチ・膠原病内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "膠原病などの経過観察で尿異常が見つかった場合、すでに行った検査と経過を共有し、腎臓内科や泌尿器科を含む精査の受け入れ先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "psy",
+    "to_name": "精神科・心療内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "向精神薬の処方を受けている患者から排尿に関する相談があった場合、服薬歴・症状経過を共有して泌尿器の評価を受けられる窓口を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "ortho",
+    "to_name": "整形外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "腰背部の痛みで初診窓口が重なる場合がある。運動器・尿路の評価が可能な範囲、外来で対応できない場合の院外連絡先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "neurology",
+    "to_name": "脳神経内科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "神経疾患に伴う排尿障害を併診する場合、泌尿器科の検査・継続管理と、神経症状の経過を共有する担当を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "neuro",
+    "to_name": "脳神経外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "脊髄・脊椎疾患に排尿障害が併存する場合に、脳神経外科の対象部位、泌尿器評価の受け入れ、術後の経過共有先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "derm",
+    "to_name": "皮膚科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "外性器周囲の皮膚・粘膜症状や性感染症の相談で窓口が重なり得る。各科が扱う部位・検査・プライバシーに配慮した紹介経路を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "plas",
+    "to_name": "形成外科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "外陰部の術後や再建に関連する相談がある場合、尿路の機能評価と創管理・再建を引き受ける施設、院外の専門紹介先を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "oph",
+    "to_name": "眼科",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "排尿症状の治療薬について眼科手術前に情報共有が必要となる場合など、処方歴を照会する窓口と回答方法を確認する。",
+    "status": "unassessed"
+  },
+  {
+    "from_id": "uro",
+    "from_name": "泌尿器科",
+    "to_id": "general",
+    "to_name": "総合内科・総合診療",
+    "rejection_score": null,
+    "reverse_score": null,
+    "asymmetry_gap": null,
+    "breakdown": null,
+    "mall_judgment": "未評価",
+    "rationale": "排尿症状や健診での血尿の初診をどの範囲で受けるか、泌尿器の専門検査への予約経路、検査後のフォロー先を確認する。",
+    "status": "unassessed"
+  }
+]
